@@ -1,3 +1,7 @@
+Explanation of some JSON fields that are used in abilities, conditions, and actions.
+
+***
+
 # Action Result
 
 > Used to indicate the result of a certain action.
