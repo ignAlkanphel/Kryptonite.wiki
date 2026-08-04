@@ -6,7 +6,7 @@ Applies the "minecraft:bone_meal" item to the target block as if a dispenser or 
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `show_effects` | Boolean | If true, particles/effects will be shown when applying. | false | true |
+| `show_effects` | Boolean | If true, its particles/effects will be visible. | false | true |
 
 ### Examples
 
