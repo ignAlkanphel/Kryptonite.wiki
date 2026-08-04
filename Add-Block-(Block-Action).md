@@ -1,6 +1,6 @@
 ID: `kryptonite:add_block`
 
-Adds/places a block at action position (offset by the direction of the action).
+Adds/places a block at the action position (offset by the direction of the action).
 
 ## Settings
 
