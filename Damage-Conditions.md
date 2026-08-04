@@ -1,3 +1,3 @@
 Damage Conditions operate on the context: `BiConditionContext(DamageSource source, float amount)`
 
-That context allows checking the type of damage dealt & how much damage was dealt.
+That context allows them to check the damage type and the amount of damage dealt.
