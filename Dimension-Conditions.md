@@ -1,3 +1,3 @@
-Dimension Conditions operates on the context: `DimensionConditionContext(DimensionType dimensionType, Level level, Entity entity)`
+Dimension Conditions operate on the context: `DimensionConditionContext(DimensionType dimensionType, Level level, Entity entity)`
 
-That context allows checking the properties of a dimension.
+That context allows them to check the properties of a dimension.
