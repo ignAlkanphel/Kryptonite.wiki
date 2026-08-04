@@ -1,1 +1,1 @@
-Welcome to the Kryptonite wiki!
+Welcome to the Kryptonite Wiki!
