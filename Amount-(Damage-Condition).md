@@ -2,10 +2,10 @@ Checks whether the damage is of a specified amount.
 
 ## Settings
 
-| Setting | Type | Description | Required | Fallback Value |
+| Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| comparator | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
-| compare_to | (Dynamic) Value | Value that is being compared against | true | / |
+| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
+| `compare_to` | (Dynamic) Value | Value that is being compared against | true | / |
 
 ### Examples:
 
