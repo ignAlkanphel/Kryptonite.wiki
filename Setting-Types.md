@@ -1,6 +1,6 @@
 # Action Result
 
-Used to indicate the result of a certain action.
+> Used to indicate the result of a certain action.
 
 ## Settings
 
@@ -17,7 +17,7 @@ Used to indicate the result of a certain action.
 
 # Destruction Type
 
-Determines how an explosion affects the terrain.
+> Determines how an explosion affects the terrain.
 
 ## Settings
 
@@ -33,7 +33,7 @@ Determines how an explosion affects the terrain.
 
 # Fluid Handling
 
-Determines how raycasts will handle fluids.
+> Determines how raycasts will handle fluids.
 
 ## Settings
 
@@ -48,7 +48,7 @@ Determines how raycasts will handle fluids.
 
 # Shape
 
-Determines the shape of an area, which can be used for block positions and/or entities.
+> Determines the shape of an area, which can be used for block positions and/or entities.
 
 ## Settings
 
@@ -62,7 +62,7 @@ Determines the shape of an area, which can be used for block positions and/or en
 
 # Shape Type
 
-Determines how raycasts will handle blocks.
+> Determines how raycasts will handle blocks.
 
 ## Settings
 
@@ -76,7 +76,7 @@ Determines how raycasts will handle blocks.
 
 # Space
 
-Determines which coordinate system is used for directions.
+> Determines which coordinate system is used for directions.
 
 ## Settings
 
@@ -95,7 +95,7 @@ Determines which coordinate system is used for directions.
 
 # Usage Phase
 
-Determines the phase when interacting with a block. The listed values are ordered by priority, with "block" being first and "item" being last.
+> Determines the phase when interacting with a block. The listed values are ordered by priority, with "block" being first and "item" being last.
 
 ## Settings
 
@@ -108,7 +108,7 @@ Determines the phase when interacting with a block. The listed values are ordere
 
 # Value Modifiers
 
-The operation used by modifier types. The listed values are ordered based on the order of priority; with add_base_early being applied before the other modifiers and set_total being applied last.
+> The operation used by modifier types. The listed values are ordered based on the order of priority; with add_base_early being applied before the other modifiers and set_total being applied last.
 
 ## Base Phase
 
