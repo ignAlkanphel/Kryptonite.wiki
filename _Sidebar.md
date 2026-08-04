@@ -21,6 +21,15 @@
 
 ***
 
+### Actions
+
+- [Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Actions)
+- [Bi Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Bi-Actions)
+- [Block Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Actions)
+- [Item Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Item-Actions)
+
+***
+
 ### Miscellaneous
 
 - [Setting Types](https://github.com/ignAlkanphel/Kryptonite/wiki/Setting-Types)
