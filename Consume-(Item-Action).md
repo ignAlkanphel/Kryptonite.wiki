@@ -6,7 +6,7 @@ Removes the specified amount of items from the item stack.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `amount` | (Dynamic) Value | Amount of items to remove. | true | / |
+| `amount` | (Dynamic) Value | Amount of items to remove. | false | 1 |
 
 ### Examples
 
