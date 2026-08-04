@@ -20,4 +20,4 @@ Checks whether the damage source is from an entity.
 }
 ```
 
-This example will check if the attacker entity is a Zombie, via the [`palladium:entity_type`](https://docs-preview.threetag.net/docs/logic/conditions#palladiumentity_type) condition
+This example will check if the attacker entity is a Zombie, via the [`palladium:entity_type`](https://docs-preview.threetag.net/docs/logic/conditions#palladiumentity_type) condition.
