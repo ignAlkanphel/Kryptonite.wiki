@@ -9,7 +9,7 @@ Checks whether the damage is of a specified amount.
 | `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
 | `compare_to` | (Dynamic) Value | Value that is being compared against | true | / |
 
-### Examples:
+### Examples
 
 ```json
 {
