@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/ignAlkanphel/Kryptonite/wiki)
 
 [Data Attachments](https://github.com/ignAlkanphel/Kryptonite/wiki/Data-Attachments)
 
