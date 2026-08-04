@@ -2,4 +2,4 @@ Home
 
 [Data Attachments](https://github.com/ignAlkanphel/Kryptonite/wiki/Data-Attachments)
 
-Test
+[Tags](https://github.com/ignAlkanphel/Kryptonite/wiki/Tags)
