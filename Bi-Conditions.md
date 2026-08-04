@@ -1,1 +1,1 @@
-placeholder
+Bi Conditions operate on the context: `BiConditionContext(Entity actor, Entity target)`
