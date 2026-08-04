@@ -1,6 +1,6 @@
 ID: `kryptonite:consume`
 
-Removes the specified amount of items from the item stack.
+Removes items from the item stack.
 
 ## Settings
 
