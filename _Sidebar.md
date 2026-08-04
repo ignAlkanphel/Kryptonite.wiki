@@ -1,4 +1,8 @@
+### Kryptonite Wiki
+
 [Home](https://github.com/ignAlkanphel/Kryptonite/wiki)
+
+***
 
 ### Miscellaneous
 
