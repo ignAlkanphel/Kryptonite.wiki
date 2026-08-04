@@ -1,3 +1,5 @@
+ID: `kryptonite:amount`
+
 Checks whether the damage is of a specified amount.
 
 ## Settings
