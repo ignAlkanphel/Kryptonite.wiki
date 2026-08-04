@@ -3,4 +3,6 @@ Block Actions operate on the context: `BlockConditionContext(SavedBlockPosition 
 That context allows them to operate on blocks in the world.
 
 # List
+- [Add Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Add-Block-(Block-Action))
 - [Area of Effect](https://github.com/ignAlkanphel/Kryptonite/wiki/Area-of-Effect-(Block-Action))
+- [Set Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Set-Block-(Block-Action))
