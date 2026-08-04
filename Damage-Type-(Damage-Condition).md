@@ -17,4 +17,4 @@ Checks whether the damage source is of a certain damage type.
 }
 ```
 
-This example will check if the damage was apart of the `"#minecraft:is_fall"` `damage_type` tag
+This example will check if the damage was apart of the `damage_type` tag `"#minecraft:is_fall"`.
