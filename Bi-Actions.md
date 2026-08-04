@@ -5,5 +5,6 @@ Who is which is determined by the `ability/condition/action` that provide this t
 
 # List
 
+- [Add Velocity](https://github.com/ignAlkanphel/Kryptonite/wiki/Add-Velocity-(Bi-Action))
 - [Set In Love](https://github.com/ignAlkanphel/Kryptonite/wiki/Set-In-Love-(Bi-Action))
 - [Tame](https://github.com/ignAlkanphel/Kryptonite/wiki/Tame-(Bi-Action))
