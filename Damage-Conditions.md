@@ -4,7 +4,7 @@ That context allows them to check the damage type and the amount of damage dealt
 
 # List
 
-- Amount
+- [Amount](https://github.com/ignAlkanphel/Kryptonite/wiki/Amount-(Damage-Condition))
 - Attacker
 - Damage Type
 - Projectile
