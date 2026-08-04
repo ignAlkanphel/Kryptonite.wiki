@@ -1,1 +1,20 @@
-placeholder
+Checks whether the damage is of a specified amount.
+
+## Settings
+
+| Setting | Type | Description | Required | Fallback Value |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| comparator | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
+| compare_to | (Dynamic) Value | Value that is being compared against | true | / |
+
+### Examples:
+
+```json
+{
+    "type": "kryptonite:amount",
+    "comparator": ">=",
+    "compare_to": 5
+}
+```
+
+This example will check if the damage was greater than or equal to 5.
