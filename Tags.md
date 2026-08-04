@@ -1,13 +1,18 @@
 ## Ignores Dampening
-`"ignores_max_superpower_sets"`
+`data/kryptonite/tags/palladium/power/ignores_dampening.json`
+
+> Makes the powers listed inside immune to power dampening.
 
 ***
 
 ## Ignores Max Superpower Sets
-`"ignores_max_superpower_sets"`
+`data/kryptonite/tags/palladium/power/ignores_max_superpower_sets.json`
 
+> Makes the powers listed inside ignore the limit of how many powers you can have.
 
 ***
 
 ## Ignores Spectator Check
-`"ignores_dampening"`
+`data/kryptonite/tags/palladium/power/ignores_spectator_check.json`
+
+> Makes the powers listed inside not disable while in [spectator](https://minecraft.wiki/w/Spectator) mode.
