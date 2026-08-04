@@ -6,4 +6,5 @@ That context allows them to operate on blocks in the world.
 - [Add Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Add-Block-(Block-Action))
 - [Area of Effect](https://github.com/ignAlkanphel/Kryptonite/wiki/Area-of-Effect-(Block-Action))
 - [Bone Meal](https://github.com/ignAlkanphel/Kryptonite/wiki/Bone-Meal-(Block-Action))
+- [Falling Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Falling-Block-(Block-Action))
 - [Set Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Set-Block-(Block-Action))
