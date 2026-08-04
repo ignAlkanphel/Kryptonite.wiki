@@ -91,6 +91,8 @@
 | velocity_horizontal | Same as velocity, except the vertical velocity is considered to be 0. |
 | velocity_horizontal_normalized | Same as velocity_horizontal, except the axes are normalized. (e.g: the axes' length are brought back to its previous length of 1 if it's of non-zero length) |
 
+![alt](https://origins.readthedocs.io/en/latest/img/space_coordinate_systems.gif)
+
 ***
 
 # Usage Phase
