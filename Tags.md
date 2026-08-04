@@ -2,6 +2,8 @@ See also: https://minecraft.wiki/w/Tag_(Java_Edition)
 
 ***
 
+# Power Tags
+
 ## Ignores Dampening
 `data/kryptonite/tags/palladium/power/ignores_dampening.json`
 
