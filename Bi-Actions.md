@@ -1,4 +1,4 @@
 Bi Actions operate on the context: `BiActionContext(Entity actor, Entity target)`
 
-The context allows checking against two entities; the `actor` & `target`. <br>
+That context allows checking against two entities; the `actor` & `target`. <br>
 Who is which is determined by the `ability/condition/action` that provide this type as a field.
