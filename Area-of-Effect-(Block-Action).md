@@ -1,6 +1,6 @@
 ID: `kryptonite:area_of_effect`
 
-Runs block actions on all blocks within a radius.
+Runs the specified block actions on all blocks within a radius.
 
 ## Settings
 
