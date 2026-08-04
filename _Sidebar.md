@@ -6,7 +6,7 @@
 
 ### Abilities
 
-- [Abilities](https://github.com/ignAlkanphel/Kryptonite/wiki/Setting-Types)
+- [Abilities](https://github.com/ignAlkanphel/Kryptonite/wiki/Abilities)
 
 ***
 
