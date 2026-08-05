@@ -1,6 +1,6 @@
 ID: `kryptonite:amount`
 
-Checks the destroy speed value of the block.
+Checks and compares the destroy speed value of the block.
 
 | Note |
 | ---- |
