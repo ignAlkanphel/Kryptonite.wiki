@@ -3,4 +3,5 @@ Dimension Conditions operate on the context: `DimensionConditionContext(Dimensio
 That context allows them to check the properties of a dimension.
 
 # List
+
 - Ambient Light
