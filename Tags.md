@@ -6,7 +6,7 @@ See also: https://minecraft.wiki/w/Tag_(Java_Edition)
 
 Tags that are used by (super)powers.
 
-Kryptonite provides new ones you can hook into to do different things.
+Kryptonite provides new ones you can hook into that do different things.
 
 ## Ignores Dampening
 `data/kryptonite/tags/palladium/power/ignores_dampening.json`
