@@ -4,4 +4,4 @@ That context allows them to check the properties of a dimension.
 
 # List
 
-- Ambient Light
+- [Ambient Light](https://github.com/ignAlkanphel/Kryptonite/wiki/Ambient-Light-(Dimension-Condition))
