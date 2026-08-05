@@ -14,6 +14,7 @@ See also: https://docs-preview.threetag.net/docs/logic/conditions
 - [Block In](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-In-(Condition))
 - [Block On](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-On-(Condition))
 - [Calendar](https://github.com/ignAlkanphel/Kryptonite/wiki/Calendar-(Condition))
+- [Damage Immunity](https://github.com/ignAlkanphel/Kryptonite/wiki/Damage-Immunity-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
 - [Has UUID](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-UUID-(Condition))
 - [Is Effect Possible](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Effect-Possible-(Condition))
