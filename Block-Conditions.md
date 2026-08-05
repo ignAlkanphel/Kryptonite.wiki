@@ -19,6 +19,7 @@ That context allows them to check blocks in the world.
 - [Is In Snow](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Snow-(Block-Condition))
 - [Is In Thunder](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Thunder-(Block-Condition))
 - [Light Blocking](https://github.com/ignAlkanphel/Kryptonite/wiki/Light-Blocking-(Block-Condition))
+- [Light Level](https://github.com/ignAlkanphel/Kryptonite/wiki/Light-Level-(Block-Condition))
 - [Movement Blocking](https://github.com/ignAlkanphel/Kryptonite/wiki/Movement-Blocking-(Block-Condition))
 - [NBT](https://github.com/ignAlkanphel/Kryptonite/wiki/NBT-(Block-Condition))
 - [Replaceable](https://github.com/ignAlkanphel/Kryptonite/wiki/Replaceable-(Block-Condition))
