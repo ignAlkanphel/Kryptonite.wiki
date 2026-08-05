@@ -23,4 +23,4 @@ Checks the current real-life date and time. Omitted fields are ignored.
 }
 ```
 
-This example will check if the date is the 8th of July.
+This example will check if the date is July 8th.
