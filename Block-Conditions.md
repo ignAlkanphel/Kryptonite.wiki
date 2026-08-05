@@ -1,3 +1,11 @@
 Block Conditions operate on the context: `BlockConditionContext(SavedBlockPosition savedBlockPosition)`
 
 That context allows them to check blocks in the world.
+
+# List
+
+- [Can See Sky](https://github.com/ignAlkanphel/Kryptonite/wiki/Can-See-Sky-(Block-Condition))
+- [Is In Rain](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Rain-(Block-Condition))
+- [Is In Snow](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Snow-(Block-Condition))
+- [Is In Thunder](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Thunder-(Block-Condition))
+- [Light Blocking](https://github.com/ignAlkanphel/Kryptonite/wiki/Light-Blocking-(Block-Condition))
