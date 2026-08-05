@@ -1,4 +1,6 @@
-See also: https://docs-preview.threetag.net/docs/logic/conditions
+| Note |
+| ---- |
+| See also: https://docs-preview.threetag.net/docs/logic/conditions |
 
 ***
 
