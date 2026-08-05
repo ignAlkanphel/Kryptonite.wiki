@@ -34,4 +34,4 @@ This example will check if the entity has NO item equipped in their `mainhand`
 }
 ```
 
-This example will check if the entity has a `minecraft:diamond_sword` equipped in their `mainhand`
+This example will check if the entity has a `minecraft:diamond_sword` item equipped in their `mainhand`
