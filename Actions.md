@@ -17,3 +17,7 @@ See also: https://docs-preview.threetag.net/docs/logic/actions
 - [Respawn Reset](https://github.com/ignAlkanphel/Kryptonite/wiki/Respawn-Reset-(Action))
 - [Switch Hotbar Slot](https://github.com/ignAlkanphel/Kryptonite/wiki/Switch-Hotbar-Slot-(Action))
 - [Vehicle Dismount](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Dismount-(Action))
+- [Vehicle Passenger Action
+](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Passenger-Action-(Action))
+- [Vehicle Riding Action
+](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-Action-(Action))
