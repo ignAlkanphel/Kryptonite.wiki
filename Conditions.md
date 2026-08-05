@@ -16,6 +16,7 @@
 - [Calendar](https://github.com/ignAlkanphel/Kryptonite/wiki/Calendar-(Condition))
 - [Damage Immunity](https://github.com/ignAlkanphel/Kryptonite/wiki/Damage-Immunity-(Condition))
 - [Dimension](https://github.com/ignAlkanphel/Kryptonite/wiki/Dimension-(Condition))
+- [Entity In Radius](https://github.com/ignAlkanphel/Kryptonite/wiki/Entity-In-Radius-(Condition))
 - [Fluid Height](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Height-(Condition))
 - [Has Effect](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Effect-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
