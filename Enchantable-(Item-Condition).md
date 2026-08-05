@@ -1,3 +1,3 @@
 ID: `kryptonite:enchantable`
 
-Checks whether the item is enchantable.
+Checks if the item is enchantable.
