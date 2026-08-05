@@ -4,6 +4,7 @@ That context allows them to check blocks in the world.
 
 # List
 
+- [Adjacent](https://github.com/ignAlkanphel/Kryptonite/wiki/Adjacent-(Block-Condition))
 - [Attachable](https://github.com/ignAlkanphel/Kryptonite/wiki/Attachable-(Block-Condition))
 - [Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-(Block-Condition))
 - [Block Entity](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Entity-(Block-Condition))
