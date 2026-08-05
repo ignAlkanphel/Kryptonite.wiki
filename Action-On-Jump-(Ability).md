@@ -12,7 +12,11 @@ Runs actions when the entity jumps.
 
 ```json
 {
-    "type": "kryptonite:vehicle_riding_root"
+    "type": "kryptonite:action_on_jump",
+    "entity_actions": {
+        "type": "palladium:run_command",
+        "command": "say Action on jump!"
+    }
 }
 ```
 
