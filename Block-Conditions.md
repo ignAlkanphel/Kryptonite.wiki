@@ -8,6 +8,7 @@ That context allows them to check blocks in the world.
 - [Attachable](https://github.com/ignAlkanphel/Kryptonite/wiki/Attachable-(Block-Condition))
 - [Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-(Block-Condition))
 - [Block Entity](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Entity-(Block-Condition))
+- [Block State](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-State-(Block-Condition))
 - [Can See Sky](https://github.com/ignAlkanphel/Kryptonite/wiki/Can-See-Sky-(Block-Condition))
 - [Is In Rain](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Rain-(Block-Condition))
 - [Is In Snow](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Snow-(Block-Condition))
