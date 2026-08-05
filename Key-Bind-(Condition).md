@@ -6,7 +6,7 @@ Checks if the player is pressing the specified keybinding.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `key` | Keybind ID | The keybinding to check. | true | / |
+| `key` | Keybind ID | The keybinding id to check. | true | / |
 
 ```json
 {
