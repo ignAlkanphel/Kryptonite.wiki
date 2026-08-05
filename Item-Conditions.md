@@ -5,6 +5,7 @@ That context allows them to check an item stack & the world.
 # List
 
 - [Amount](https://github.com/ignAlkanphel/Kryptonite/wiki/Amount-(Item-Condition))
+- [Enchantable](https://github.com/ignAlkanphel/Kryptonite/wiki/Enchantable-(Item-Condition))
 - [Enchantment](https://github.com/ignAlkanphel/Kryptonite/wiki/Enchantment-(Item-Condition))
 - [Equipable](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipable-(Item-Condition))
 - [Equipable](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipable-(Item-Condition))
