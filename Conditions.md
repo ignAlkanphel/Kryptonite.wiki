@@ -35,3 +35,8 @@
 - [Key Bind](https://github.com/ignAlkanphel/Kryptonite/wiki/Key-Bind-(Condition))
 - [NBT](https://github.com/ignAlkanphel/Kryptonite/wiki/NBT-(Condition))
 - [Predicate](https://github.com/ignAlkanphel/Kryptonite/wiki/Predicate-(Condition))
+- [Vehicle Passenger](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Passenger-(Condition))
+- [Vehicle Passenger Recursive](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Passenger-Recursive-(Condition))
+- [Vehicle Riding](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-(Condition))
+- [Vehicle Riding Recursive](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-Recursive-(Condition))
+- [Vehicle Riding Root](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-Root-(Condition))
