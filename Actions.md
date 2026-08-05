@@ -13,6 +13,7 @@ See also: https://docs-preview.threetag.net/docs/logic/actions
 - [Equipment](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipment-(Action))
 - [Explode](https://github.com/ignAlkanphel/Kryptonite/wiki/Explode-(Action))
 - [Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Game-Event-(Action))
+- [Raycast](https://github.com/ignAlkanphel/Kryptonite/wiki/Raycast-(Action))
 - [Respawn Teleport](https://github.com/ignAlkanphel/Kryptonite/wiki/Respawn-Teleport-(Action))
 - [Respawn Reset](https://github.com/ignAlkanphel/Kryptonite/wiki/Respawn-Reset-(Action))
 - [Switch Hotbar Slot](https://github.com/ignAlkanphel/Kryptonite/wiki/Switch-Hotbar-Slot-(Action))
