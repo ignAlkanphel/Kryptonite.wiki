@@ -34,3 +34,4 @@
 - [Is Using Item](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Using-Item-(Condition))
 - [Key Bind](https://github.com/ignAlkanphel/Kryptonite/wiki/Key-Bind-(Condition))
 - [NBT](https://github.com/ignAlkanphel/Kryptonite/wiki/NBT-(Condition))
+- [Predicate](https://github.com/ignAlkanphel/Kryptonite/wiki/Predicate-(Condition))
