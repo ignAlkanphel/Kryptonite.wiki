@@ -1,6 +1,6 @@
 ID: `kryptonite:adjacent`
 
-Checks whether a specified amount of blocks adjacent to the block in question fulfills the block conditions.
+Checks and compares whether a specified amount of blocks adjacent to the block in question fulfills the block conditions.
 
 ## Settings
 
