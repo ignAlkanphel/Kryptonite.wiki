@@ -14,6 +14,9 @@ Who is which is determined by the `ability/condition/action` that provide this t
 - [Objective Score](https://github.com/ignAlkanphel/Kryptonite/wiki/Objective-Score-(Bi-Condition))
 - [Owner](https://github.com/ignAlkanphel/Kryptonite/wiki/Owner-(Bi-Condition))
 - [Relative Rotation](https://github.com/ignAlkanphel/Kryptonite/wiki/Relative-Rotation-(Bi-Condition))
+- [Vehicle Riding](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-(Bi-Condition))
+- [Vehicle Riding Recursive](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-Recursive-(Bi-Condition))
+- [Vehicle Riding Root](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-Root-(Bi-Condition))
 
 # Meta
 
