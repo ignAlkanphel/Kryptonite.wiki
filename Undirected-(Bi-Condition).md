@@ -6,7 +6,7 @@ Checks if these conditions are true before or after swapping the actor & target 
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `conditions` | Bi Condition, Bi Condition[] | The bi conditions that must be fulfilled. | true | / |
+| `conditions` | Bi Condition, Bi Condition[] | The conditions that must be fulfilled. | true | / |
 
 ### Examples
 
