@@ -15,6 +15,7 @@ See also: https://docs-preview.threetag.net/docs/logic/conditions
 - [Block On](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-On-(Condition))
 - [Calendar](https://github.com/ignAlkanphel/Kryptonite/wiki/Calendar-(Condition))
 - [Damage Immunity](https://github.com/ignAlkanphel/Kryptonite/wiki/Damage-Immunity-(Condition))
+- [Dimension](https://github.com/ignAlkanphel/Kryptonite/wiki/Dimension-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
 - [Has UUID](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-UUID-(Condition))
 - [Is Effect Possible](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Effect-Possible-(Condition))
