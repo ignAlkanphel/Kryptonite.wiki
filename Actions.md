@@ -10,4 +10,4 @@ See also: https://docs-preview.threetag.net/docs/logic/actions
 - [Block Action At](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Action-At-(Action))
 - [Display Item Activation
 ](https://github.com/ignAlkanphel/Kryptonite/wiki/Display-Item-Activation-(Action))
-- [Equipment Action](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipment-Action-(Action))
+- [Equipment](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipment-(Action))
