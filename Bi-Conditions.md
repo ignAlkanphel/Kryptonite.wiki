@@ -13,6 +13,7 @@ Who is which is determined by the `ability/condition/action` that provide this t
 - [Equal](https://github.com/ignAlkanphel/Kryptonite/wiki/Equal-(Bi-Condition))
 - [Objective Score](https://github.com/ignAlkanphel/Kryptonite/wiki/Objective-Score-(Bi-Condition))
 - [Owner](https://github.com/ignAlkanphel/Kryptonite/wiki/Owner-(Bi-Condition))
+- [Relative Rotation](https://github.com/ignAlkanphel/Kryptonite/wiki/Relative-Rotation-(Bi-Condition))
 
 # Meta
 
