@@ -6,3 +6,4 @@ That context allows them to check the properties of a dimension.
 
 - [Ambient Light](https://github.com/ignAlkanphel/Kryptonite/wiki/Ambient-Light-(Dimension-Condition))
 - [Attributes](https://github.com/ignAlkanphel/Kryptonite/wiki/Attributes-(Dimension-Condition))
+- [Cardinal Light](https://github.com/ignAlkanphel/Kryptonite/wiki/Cardinal-Light-(Dimension-Condition))
