@@ -2,6 +2,10 @@ Dimension Conditions operate on the context: `DimensionConditionContext(Dimensio
 
 That context allows them to check the properties of a dimension.
 
+| Note |
+| ---- |
+| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Dimension-(Condition) |
+
 # List
 
 - [Ambient Light](https://github.com/ignAlkanphel/Kryptonite/wiki/Ambient-Light-(Dimension-Condition))
