@@ -19,4 +19,4 @@ Damages the item stack.
 } 
 ```
 
-This example will damage the item stack by 10, ignoring the "minecraft:unbreaking" enchantment.
+This example will damage the item stack by 10, ignoring the `minecraft:unbreaking` enchantment.
