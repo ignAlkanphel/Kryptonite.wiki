@@ -24,4 +24,4 @@ Checks how many blocks are overlapping with the entity's eyes or feet.
 }
 ```
 
-This example will check if the entity is currently inside a two-block tall foliage block (e.g. `minecraft:rose_bush`) that belongs in the tag `#minecraft:flowers (data\minecraft\tags\block\flowers.json)`.
+This example will check if the entity is currently inside a two-block tall foliage block that belongs in the tag `#minecraft:flowers (data\minecraft\tags\block\flowers.json)`. For example, a `minecraft:rose_bush` or `minecraft:sunflower`
