@@ -1,3 +1,5 @@
+ID: `kryptonite:objective_score`
+
 Compares the scoreboard objective scores of the actor & target entities.
 
 | Note |
