@@ -8,3 +8,5 @@ See also: https://docs-preview.threetag.net/docs/logic/conditions
 - [Is In Snow](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Snow-(Condition))
 - [Is In Thunder](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Thunder-(Condition))
 - [Is Tamed](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Tamed-(Condition))
+- [Is Using Correct Tool](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Using-Correct-Tool-(Condition))
+- [Is Using Item](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Using-Item-(Condition))
