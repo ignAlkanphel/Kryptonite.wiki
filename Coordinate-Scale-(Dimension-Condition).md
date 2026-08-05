@@ -1,6 +1,6 @@
 ID: `kryptonite:coordinate_scale`
 
-Checks the coordinate scale of the dimension.
+Checks and compares the coordinate scale of the dimension.
 
 ## Settings
 
