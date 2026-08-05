@@ -5,3 +5,4 @@ That context allows them to check an item stack & the world.
 # List
 
 - [Amount](https://github.com/ignAlkanphel/Kryptonite/wiki/Amount-(Item-Condition))
+- [Block Item](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Item-(Item-Condition))
