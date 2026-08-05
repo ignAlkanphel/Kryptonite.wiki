@@ -7,7 +7,7 @@ Damages the item stack.
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `amount` | (Dynamic) Value | Amount of damage to apply to the item stack. | false | 1 |
-| `ignore_unbreaking` | Boolean | If true, it will ignore the "minecraft:unbreaking" enchantment. | false | false |
+| `ignore_unbreaking` | Boolean | If true, it will ignore the `minecraft:unbreaking` enchantment. | false | false |
 
 ### Examples
 
