@@ -2,10 +2,6 @@ ID: `kryptonite:relative_rotation`
 
 Compares the rotation angle of the actor entity to the target entity.
 
-| Note |
-| ---- |
-| Scoreboards are NOT synced to the client unless displayed. |
-
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
