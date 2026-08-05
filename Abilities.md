@@ -7,6 +7,7 @@
 - [Action On Jump](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Jump-(Ability))
 - [Action On Land](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Land-(Ability))
 - [Prevent Slowdown](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Slowdown-(Ability))
+- [Prevent Sprinting](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Sprinting-(Ability))
 - [Shaking](https://github.com/ignAlkanphel/Kryptonite/wiki/Shaking-(Ability))
 
 # Compat
