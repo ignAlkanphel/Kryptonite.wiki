@@ -6,3 +6,6 @@
 
 - [Action On Jump](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Jump-(Ability))
 - [Action On Land](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Land-(Ability))
+
+# Compat
+- [Shoulder Surfing](https://github.com/ignAlkanphel/Kryptonite/wiki/Shoulder-Surfing-(Ability))
