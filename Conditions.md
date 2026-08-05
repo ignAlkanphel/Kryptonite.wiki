@@ -23,6 +23,7 @@
 - [Has Effect](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Effect-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
 - [Has UUID](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-UUID-(Condition))
+- [Inventory](https://github.com/ignAlkanphel/Kryptonite/wiki/Inventory-(Condition))
 - [Is Effect Possible](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Effect-Possible-(Condition))
 - [Is Entity](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Entity-(Condition))
 - [Is Glowing](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Glowing-(Condition))
