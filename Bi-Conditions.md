@@ -12,6 +12,7 @@ Who is which is determined by the `ability/condition/action` that provide this t
 - [Distance](https://github.com/ignAlkanphel/Kryptonite/wiki/Distance-(Bi-Condition))
 - [Equal](https://github.com/ignAlkanphel/Kryptonite/wiki/Equal-(Bi-Condition))
 - [Objective Score](https://github.com/ignAlkanphel/Kryptonite/wiki/Objective-Score-(Bi-Condition))
+- [Owner](https://github.com/ignAlkanphel/Kryptonite/wiki/Owner-(Bi-Condition))
 
 # Meta
 
