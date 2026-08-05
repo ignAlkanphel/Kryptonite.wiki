@@ -10,6 +10,7 @@ See also: https://docs-preview.threetag.net/docs/logic/conditions
 - [Block Breaking](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Breaking-(Condition))
 - [Block Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Collision-(Condition))
 - [Block Collision Horizontal](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Collision-Horizontal-(Condition))
+- [Block In Anywhere](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-In-Anywhere-(Condition))
 - [Block In](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-In-(Condition))
 - [Block On](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-On-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
