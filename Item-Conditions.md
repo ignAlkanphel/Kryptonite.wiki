@@ -11,7 +11,6 @@ That context allows them to check an item stack & the world.
 - [Enchantable](https://github.com/ignAlkanphel/Kryptonite/wiki/Enchantable-(Item-Condition))
 - [Enchantment](https://github.com/ignAlkanphel/Kryptonite/wiki/Enchantment-(Item-Condition))
 - [Equipable](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipable-(Item-Condition))
-- [Equipable](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipable-(Item-Condition))
 - [Fuel](https://github.com/ignAlkanphel/Kryptonite/wiki/Fuel-(Item-Condition))
 - [Holder Condition](https://github.com/ignAlkanphel/Kryptonite/wiki/Holder-Condition-(Item-Condition))
 - [Item](https://github.com/ignAlkanphel/Kryptonite/wiki/Item-(Item-Condition))
