@@ -1,6 +1,6 @@
 ID: `kryptonite:cooldown_relative`
 
-Checks and compares the current cooldown progress of the item stack relative to its total cooldown by percentage. <br>
+Checks and compares the current cooldown progress of the item stack relative to its total cooldown by percentage. <br><br>
 The formula is `remainingCooldown / totalCooldown`.
 
 ## Settings
