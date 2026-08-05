@@ -4,7 +4,7 @@ See also: https://minecraft.wiki/w/Tag_(Java_Edition)
 
 # Power Tags
 
-Tags that are used by (super)powers.
+Tags that are used by (super)powers. <br>
 Kryptonite provides new ones you can hook into to do different things.
 
 ## Ignores Dampening
