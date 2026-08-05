@@ -4,6 +4,7 @@ That context allows them to check blocks in the world.
 
 # List
 
+- [Attachable](https://github.com/ignAlkanphel/Kryptonite/wiki/Attachable-(Block-Condition))
 - [Can See Sky](https://github.com/ignAlkanphel/Kryptonite/wiki/Can-See-Sky-(Block-Condition))
 - [Is In Rain](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Rain-(Block-Condition))
 - [Is In Snow](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Snow-(Block-Condition))
