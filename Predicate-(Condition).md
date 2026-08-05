@@ -18,6 +18,6 @@ Warning that it operates on the server-side.
 ```json
 {
     "type": "kryptonite:predicate",
-    "predicate": "datapack:test"
+    "predicate": "namespace:predicate_id"
 }
 ```
