@@ -13,6 +13,7 @@ See also: https://docs-preview.threetag.net/docs/logic/conditions
 - [Block In Anywhere](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-In-Anywhere-(Condition))
 - [Block In](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-In-(Condition))
 - [Block On](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-On-(Condition))
+- [Calendar](https://github.com/ignAlkanphel/Kryptonite/wiki/Calendar-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
 - [Has UUID](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-UUID-(Condition))
 - [Is Effect Possible](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Effect-Possible-(Condition))
