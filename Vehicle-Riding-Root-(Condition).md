@@ -10,7 +10,7 @@ Checks whether the `actor` entity is indirectly riding the `target` entity.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, these conditions must be fulfilled by either or both the `actor` & and `target` entities. | false | / |
+| `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, these conditions must be fulfilled by either or both the `actor` & `target` entities. | false | / |
 
 ### Examples
 
