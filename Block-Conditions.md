@@ -16,6 +16,7 @@ That context allows them to check blocks in the world.
 - [Fluid Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Type-(Block-Condition))
 - [Friction](https://github.com/ignAlkanphel/Kryptonite/wiki/Friction-(Block-Condition))
 - [Height](https://github.com/ignAlkanphel/Kryptonite/wiki/Height-(Block-Condition))
+- [Is Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Block-(Block-Condition))
 - [Is In Rain](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Rain-(Block-Condition))
 - [Is In Snow](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Snow-(Block-Condition))
 - [Is In Thunder](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Thunder-(Block-Condition))
