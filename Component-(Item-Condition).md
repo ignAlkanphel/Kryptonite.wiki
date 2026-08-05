@@ -3,6 +3,13 @@ ID: `kryptonite:component`
 Checks if an item has the specified data components. <br><br>
 Leave one empty `"minecraft:damage_resistant": {}` to check if the component simply exists on the item.
 
+## Settings
+
+| Key | Type | Description | Required | Fallback |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| `components` | Data Component | The components to check. | false | / |
+
+
 ### Examples
 
 ```json
