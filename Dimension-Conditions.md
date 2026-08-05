@@ -14,3 +14,4 @@ That context allows them to check the properties of a dimension.
 - [Has Ender Dragon Fight](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Ender-Dragon-Fight-(Dimension-Condition))
 - [Has Fixed Time](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Fixed-Time-(Dimension-Condition))
 - [Has Skylight](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Skylight-(Dimension-Condition))
+- [Height](https://github.com/ignAlkanphel/Kryptonite/wiki/Height-(Dimension-Condition))
