@@ -6,6 +6,7 @@ That context allows them to check an item stack & the world.
 
 - [Amount](https://github.com/ignAlkanphel/Kryptonite/wiki/Amount-(Item-Condition))
 - [Block Item](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Item-(Item-Condition))
+- [Component](https://github.com/ignAlkanphel/Kryptonite/wiki/Component-(Item-Condition))
 - [Cooldown](https://github.com/ignAlkanphel/Kryptonite/wiki/Cooldown-(Item-Condition))
 - [Cooldown Relative](https://github.com/ignAlkanphel/Kryptonite/wiki/Cooldown-Relative-(Item-Condition))
 - [Damageable](https://github.com/ignAlkanphel/Kryptonite/wiki/Damageable-(Item-Condition))
