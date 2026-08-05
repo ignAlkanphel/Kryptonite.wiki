@@ -4,4 +4,4 @@ Checks if the entity is currently using an item (e.g. eating a food item, using 
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `item_conditions` | Item Condition, Item Condition[] | If specified, these conditions must be fulfilled for the item. | false | / |
+| `item_conditions` | Item Condition, Item Condition[] | If specified, these conditions must be fulfilled by the item being used. | false | / |
