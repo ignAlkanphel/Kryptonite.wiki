@@ -1,6 +1,10 @@
 ID: `kryptonite:entity_in_radius`
 
-Checks the number of entities within a radius. In the context of this ability, the "actor" is the entity with this ability & the "target" is the entity being counted.
+Checks the number of entities within a radius.
+
+| Note |
+| ---- |
+| In the context of this ability, the `actor` is the entity with this ability & the `target` is the entity being counted. |
 
 ## Settings
 
