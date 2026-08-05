@@ -17,3 +17,4 @@ That context allows them to check the properties of a dimension.
 - [Height](https://github.com/ignAlkanphel/Kryptonite/wiki/Height-(Dimension-Condition))
 - [Infiniburn](https://github.com/ignAlkanphel/Kryptonite/wiki/Infiniburn-(Dimension-Condition))
 - [Logical Height](https://github.com/ignAlkanphel/Kryptonite/wiki/Logical-Height-(Dimension-Condition))
+- [Min Y](https://github.com/ignAlkanphel/Kryptonite/wiki/Min-Y-(Dimension-Condition))
