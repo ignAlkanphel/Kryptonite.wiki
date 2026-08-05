@@ -28,4 +28,4 @@ Checks the environment attributes of the dimension.
 }
 ```
 
-This example will check if the environment attributes of the current dimension you are in have these settings.
+This example will check if the environment attributes of the dimension you are in have these settings.
