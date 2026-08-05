@@ -1,6 +1,7 @@
 ID: `kryptonite:fluid_height`
 
-Checks how high specific fluid is at the entity. A fluid height of 0 means the entity is not touching fluid.
+Checks how high specific fluid is at the entity. <br>
+A fluid height of `0` means the entity is not touching fluid.
 
 ## Settings
 
