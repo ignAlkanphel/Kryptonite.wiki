@@ -8,6 +8,8 @@ See also: https://docs-preview.threetag.net/docs/logic/conditions
 - [Air](https://github.com/ignAlkanphel/Kryptonite/wiki/Air-(Condition))
 - [Attribute](https://github.com/ignAlkanphel/Kryptonite/wiki/Attribute-(Condition))
 - [Block Breaking](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Breaking-(Condition))
+- [Block Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Collision-(Condition))
+- [Block Collision Horizontal](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Collision-Horizontal-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
 - [Has UUID](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-UUID-(Condition))
 - [Is Effect Possible](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Effect-Possible-(Condition))
