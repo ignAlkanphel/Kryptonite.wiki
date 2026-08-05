@@ -7,5 +7,6 @@ Who is which is determined by the `ability/condition/action` that provide this t
 
 - [Attacker](https://github.com/ignAlkanphel/Kryptonite/wiki/Attacker-(Bi-Condition))
 - [Attack Target](https://github.com/ignAlkanphel/Kryptonite/wiki/Attack-Target-(Bi-Condition))
+- [Can See](https://github.com/ignAlkanphel/Kryptonite/wiki/Can-See-(Bi-Condition))
 
 # Meta
