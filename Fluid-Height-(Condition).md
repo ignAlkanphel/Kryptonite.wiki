@@ -8,8 +8,8 @@ A fluid height of `0` means the entity is not touching fluid.
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `fluid_tag` | Fluid Tag | The fluid tag to check. | false | / |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | false | GREATER_OR_EQUAL |
-| `compare_to` | (Dynamic) Value | Value that is being compared against | false | 1 |
+| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
+| `compare_to` | (Dynamic) Value | Value that is being compared against | true | / |
 
 ### Examples
 
