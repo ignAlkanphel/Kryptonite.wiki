@@ -7,7 +7,7 @@ Leave one empty `"minecraft:damage_resistant": {}` to check if the component sim
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `components` | Data Component | The components to check. | false | / |
+| `components` | Data Component | The components to check. | true | / |
 
 
 ### Examples
