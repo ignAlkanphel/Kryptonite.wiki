@@ -1,0 +1,23 @@
+ID: `kryptonite:durability_relative`
+
+Checks and compares the current durability of the item relative to its max durability by percentage. <br><br>
+The formula is `currentDurability / maxDurability`
+
+## Settings
+
+| Key | Type | Description | Required | Fallback |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
+| `compare_to` | (Dynamic) Value | Value that is being compared against | true | / |
+
+### Examples
+
+```json
+{
+    "type": "kryptonite:durability_relative",
+    "comparator": ">=",
+    "compare_to": 0.9
+}
+```
+
+This example will check if the item has a durability of 90% or greater.
