@@ -5,6 +5,7 @@ That context allows them to check blocks in the world.
 # List
 
 - [Attachable](https://github.com/ignAlkanphel/Kryptonite/wiki/Attachable-(Block-Condition))
+- [Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-(Block-Condition))
 - [Block Entity](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Entity-(Block-Condition))
 - [Can See Sky](https://github.com/ignAlkanphel/Kryptonite/wiki/Can-See-Sky-(Block-Condition))
 - [Is In Rain](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Rain-(Block-Condition))
