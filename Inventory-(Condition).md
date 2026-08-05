@@ -41,4 +41,4 @@ This example will check if 10 or more slots are occupied by any items in the inv
 }
 ```
 
-This example will check if the entity has 16 or less individual items that are included in the tag `#minecraft:flowers (data\minecraft\tags\block\)` in the inventory
+This example will check if the entity has 16 or less individual items that are included in the tag `#minecraft:flowers (data\minecraft\tags\block\)` in the inventory.
