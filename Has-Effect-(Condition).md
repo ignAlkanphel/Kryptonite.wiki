@@ -31,7 +31,7 @@ This example will check if the entity has an effect in general.
 }
 ```
 
-This example will check if the entity has any effect with an amplifier of 1.
+This example will check if the entity has any effect with at least an amplifier of 1.
 
 ```json
 {
