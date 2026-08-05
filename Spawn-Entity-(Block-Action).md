@@ -26,4 +26,4 @@ Spawns an entity at the block's position.
 }
 ```
 
-This example will spawn, at the location of the block, a `"minecraft:creeper"` with a custom name and will run the [Run Command](https://docs-preview.threetag.net/docs/logic/actions#palladiumrun_command) action to give it a glowing effect.
+This example will spawn, at the location of the block, a `minecraft:creeper` with a custom name and will run the [Run Command](https://docs-preview.threetag.net/docs/logic/actions#palladiumrun_command) action to give it a glowing effect.
