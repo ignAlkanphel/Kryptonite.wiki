@@ -1,6 +1,6 @@
 ID: `kryptonite:cardinal_light`
 
-Checks the cardinal lighting type of the dimension.
+Checks if the cardinal lighting type of the dimension matches the specified type.
 
 ## Settings
 
