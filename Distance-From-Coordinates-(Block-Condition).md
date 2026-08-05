@@ -1,6 +1,6 @@
 ID: `kryptonite:distance_from_coordinates`
 
-Checks and compares the distance of the entity's current position to the specified coordinates.
+Checks and compares the distance of the block's current position to the specified coordinates.
 
 ## Settings
 
@@ -22,10 +22,15 @@ Checks and compares the distance of the entity's current position to the specifi
 
 ```json
 "block_conditions": {
-    "type": "kryptonite:distance_from_coordinates"
-    "comparator": "<=",
-    "compare_to": 10.0
+    "type": "kryptonite:distance_from_coordinates",
+    "offset": {
+        "x": 1024,
+        "z": 512
+    },
+    "ignore_y": true,
+    "comparator": "<",
+    "compare_to": 8
 }
 ```
 
-This example will check if the entity is within a 10 blocks radius relative to the specified coordinates (X: 0, Y: 0, Z: 0).
+This example will check if the block is within an 8 blocks radius relative to the specified coordinates (X: 1024, Z: 512).
