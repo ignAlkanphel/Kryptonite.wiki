@@ -1,6 +1,6 @@
 ID: `kryptonite:display_item_activation`
 
-Triggers an item to animate on the screen like when a Totem of Undying is used.
+Triggers an item to animate on the screen like when a Totem of Undying is activated.
 
 ## Settings
 
@@ -17,4 +17,4 @@ Triggers an item to animate on the screen like when a Totem of Undying is used.
 }
 ```
 
-This example will display an animated 'minecraft:book' item on the screen just like when a Totem of Undying is used.
+This example will display an animated 'minecraft:book' item on the screen just like when a Totem of Undying is activated.
