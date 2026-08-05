@@ -1,6 +1,6 @@
-ID: `kryptonite:equipment`
+ID: `kryptonite:inventory`
 
-Checks if the entity has the specified item equipped in the specified equipment slot.
+Checks and compares the inventory of the entity.
 
 | Note |
 | ---- |
