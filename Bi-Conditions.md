@@ -12,3 +12,5 @@ Who is which is determined by the `ability/condition/action` that provide this t
 - [Distance](https://github.com/ignAlkanphel/Kryptonite/wiki/Distance-(Bi-Condition))
 
 # Meta
+
+- [Equal](https://github.com/ignAlkanphel/Kryptonite/wiki/Equal-(Bi-Condition))
