@@ -17,3 +17,4 @@ Who is which is determined by the `ability/condition/action` that provide this t
 - [Actor Condition](https://github.com/ignAlkanphel/Kryptonite/wiki/Actor-Condition-(Bi-Condition))
 - [Invert](https://github.com/ignAlkanphel/Kryptonite/wiki/Invert-(Bi-Condition))
 - [Target Condition](https://github.com/ignAlkanphel/Kryptonite/wiki/Target-Condition-(Bi-Condition))
+- [Undirected](https://github.com/ignAlkanphel/Kryptonite/wiki/Undirected-(Bi-Condition))
