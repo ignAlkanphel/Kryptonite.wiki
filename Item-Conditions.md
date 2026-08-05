@@ -10,6 +10,7 @@ That context allows them to check an item stack & the world.
 - [Cooldown Relative](https://github.com/ignAlkanphel/Kryptonite/wiki/Cooldown-Relative-(Item-Condition))
 - [Damageable](https://github.com/ignAlkanphel/Kryptonite/wiki/Damageable-(Item-Condition))
 - [Durability](https://github.com/ignAlkanphel/Kryptonite/wiki/Durability-(Item-Condition))
+- [Durability Relative](https://github.com/ignAlkanphel/Kryptonite/wiki/Durability-Relative-(Item-Condition))
 - [Empty](https://github.com/ignAlkanphel/Kryptonite/wiki/Empty-(Item-Condition))
 - [Enchantable](https://github.com/ignAlkanphel/Kryptonite/wiki/Enchantable-(Item-Condition))
 - [Enchantment](https://github.com/ignAlkanphel/Kryptonite/wiki/Enchantment-(Item-Condition))
