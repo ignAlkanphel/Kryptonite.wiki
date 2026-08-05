@@ -10,6 +10,7 @@ That context allows them to check blocks in the world.
 - [Block Entity](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Entity-(Block-Condition))
 - [Block State](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-State-(Block-Condition))
 - [Can See Sky](https://github.com/ignAlkanphel/Kryptonite/wiki/Can-See-Sky-(Block-Condition))
+- [Command Result](https://github.com/ignAlkanphel/Kryptonite/wiki/Command-Result-(Block-Condition))
 - [Destroy Speed](https://github.com/ignAlkanphel/Kryptonite/wiki/Destroy-Speed-(Block-Condition))
 - [Explosion Resistance](https://github.com/ignAlkanphel/Kryptonite/wiki/Explosion-Resistance-(Block-Condition))
 - [Fluid Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Type-(Block-Condition))
