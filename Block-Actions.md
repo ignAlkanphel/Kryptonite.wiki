@@ -10,3 +10,4 @@ That context allows them to operate on blocks in the world.
 - [Run Command
 ](https://github.com/ignAlkanphel/Kryptonite/wiki/Run-Command-(Block-Action))
 - [Set Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Set-Block-(Block-Action))
+- [Spawn Entity](https://github.com/ignAlkanphel/Kryptonite/wiki/Spawn-Entity-(Block-Action))
