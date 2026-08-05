@@ -6,7 +6,7 @@ Checks and compares the attribute value of the entity.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `attribute` | Attribute ID | The attribute to check. | true | / |
+| `attribute` | Attribute ID | The id of the attribute to check. | true | / |
 | `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
 | `compare_to` | (Dynamic) Value | Value that is being compared against | true | / |
 
