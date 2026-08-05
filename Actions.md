@@ -12,3 +12,4 @@ See also: https://docs-preview.threetag.net/docs/logic/actions
 ](https://github.com/ignAlkanphel/Kryptonite/wiki/Display-Item-Activation-(Action))
 - [Equipment](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipment-(Action))
 - [Explode](https://github.com/ignAlkanphel/Kryptonite/wiki/Explode-(Action))
+- [Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Game-Event-(Action))
