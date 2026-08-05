@@ -29,4 +29,4 @@ This example will check if the entity is standing on a block in general.
 }
 ```
 
-This example will check if the block that the entity is on has a friction value of `0.98`
+This example will check if the block that the entity is on has a friction value of `0.98` like 'minecraft:ice'
