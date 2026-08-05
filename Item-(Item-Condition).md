@@ -12,7 +12,7 @@ Checks whether the item is of a specified type.
 
 ```json
 {
-    "type": "kryptonite:block",
+    "type": "kryptonite:item",
     "block": "minecraft:apple"
 }
 ```
