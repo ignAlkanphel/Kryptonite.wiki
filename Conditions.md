@@ -32,3 +32,5 @@
 - [Is Tamed](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Tamed-(Condition))
 - [Is Using Correct Tool](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Using-Correct-Tool-(Condition))
 - [Is Using Item](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Using-Item-(Condition))
+- [Key Bind](https://github.com/ignAlkanphel/Kryptonite/wiki/Key-Bind-(Condition))
+- [NBT](https://github.com/ignAlkanphel/Kryptonite/wiki/NBT-(Condition))
