@@ -1,6 +1,6 @@
 ID: `kryptonite:height`
 
-Checks the height of the dimension.
+Checks and compares the height of the dimension.
 
 ## Settings
 
