@@ -6,4 +6,3 @@ Welcome to the Kryptonite Wiki!
 
 - [Abilities](https://github.com/ignAlkanphel/Kryptonite/wiki/Abilities)
 - [Conditions](https://github.com/ignAlkanphel/Kryptonite/wiki/Conditions)
-- [Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Actions)
