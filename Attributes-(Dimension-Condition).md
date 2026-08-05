@@ -1,6 +1,10 @@
 ID: `kryptonite:attributes`
 
-Checks the environment attributes of the current dimension. See also: https://minecraft.wiki/w/Environment_attribute
+Checks the environment attributes of the current dimension.
+
+| Note |
+| ---- |
+| See also: https://minecraft.wiki/w/Environment_attribute |
 
 ## Settings
 
