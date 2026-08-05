@@ -7,4 +7,6 @@ That context allows them to operate on blocks in the world.
 - [Area of Effect](https://github.com/ignAlkanphel/Kryptonite/wiki/Area-of-Effect-(Block-Action))
 - [Bone Meal](https://github.com/ignAlkanphel/Kryptonite/wiki/Bone-Meal-(Block-Action))
 - [Falling Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Falling-Block-(Block-Action))
+- [Run Command
+](https://github.com/ignAlkanphel/Kryptonite/wiki/Run-Command-(Block-Action))
 - [Set Block](https://github.com/ignAlkanphel/Kryptonite/wiki/Set-Block-(Block-Action))
