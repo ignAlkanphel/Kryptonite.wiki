@@ -19,7 +19,7 @@ Checks and compares the coordinate scale of the dimension.
 }
 ```
 
-This example will check if the coordinate scale is equal to the default Nether dimension settings.
+This example will check if the coordinate scale is equal to the default Nether.
 
 ```json
 {
@@ -29,4 +29,4 @@ This example will check if the coordinate scale is equal to the default Nether d
 }
 ```
 
-This example will check if the coordinate scale is equal to the default Overworld & End dimension settings.
+This example will check if the coordinate scale is equal to the default Overworld & End.
