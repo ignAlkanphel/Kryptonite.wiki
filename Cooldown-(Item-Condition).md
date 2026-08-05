@@ -6,5 +6,5 @@ Checks and compares the remaining cooldown duration of the item stack in ticks f
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | The fuel time value (in ticks) of the item stack should be compared to the value. | true | / |
+| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
 | `compare_to` | (Dynamic) Value | Cooldown duration in ticks to compare against. | true | / |
