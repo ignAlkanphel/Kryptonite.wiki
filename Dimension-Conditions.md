@@ -11,3 +11,6 @@ That context allows them to check the properties of a dimension.
 - [Default Clock](https://github.com/ignAlkanphel/Kryptonite/wiki/Default-Clock-(Dimension-Condition))
 - [Dimension](https://github.com/ignAlkanphel/Kryptonite/wiki/Dimension-(Dimension-Condition))
 - [Has Ceiling](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Ceiling-(Dimension-Condition))
+- [Has Ender Dragon Fight](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Ender-Dragon-Fight-(Dimension-Condition))
+- [Has Fixed Time](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Fixed-Time-(Dimension-Condition))
+- [Has Skylight](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Skylight-(Dimension-Condition))
