@@ -1,6 +1,6 @@
 ID: `kryptonite:ambient_light`
 
-Checks the ambient light level of the dimension.
+Checks and compares the ambient light level of the dimension.
 
 ## Settings
 
