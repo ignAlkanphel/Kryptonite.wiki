@@ -10,3 +10,4 @@ That context allows them to check the properties of a dimension.
 - [Coordinate Scale](https://github.com/ignAlkanphel/Kryptonite/wiki/Coordinate-Scale-(Dimension-Condition))
 - [Default Clock](https://github.com/ignAlkanphel/Kryptonite/wiki/Default-Clock-(Dimension-Condition))
 - [Dimension](https://github.com/ignAlkanphel/Kryptonite/wiki/Dimension-(Dimension-Condition))
+- [Has Ceiling](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Ceiling-(Dimension-Condition))
