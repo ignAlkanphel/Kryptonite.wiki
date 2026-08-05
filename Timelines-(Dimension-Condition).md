@@ -4,7 +4,7 @@ Checks if the dimension contains any of the specified timeline ids or tags.
 
 | Note |
 | ---- |
-| See also: https://minecraft.wiki/w/Timeline|
+| See also: https://minecraft.wiki/w/Timeline |
 
 ## Settings
 
