@@ -9,5 +9,6 @@ Who is which is determined by the `ability/condition/action` that provide this t
 - [Attack Target](https://github.com/ignAlkanphel/Kryptonite/wiki/Attack-Target-(Bi-Condition))
 - [Can See](https://github.com/ignAlkanphel/Kryptonite/wiki/Can-See-(Bi-Condition))
 - [Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Collision-(Bi-Condition))
+- [Distance](https://github.com/ignAlkanphel/Kryptonite/wiki/Distance-(Bi-Condition))
 
 # Meta
