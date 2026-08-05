@@ -6,6 +6,7 @@ That context allows them to check an item stack & the world.
 
 - [Amount](https://github.com/ignAlkanphel/Kryptonite/wiki/Amount-(Item-Condition))
 - [Block Item](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Item-(Item-Condition))
+- [Equipable](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipable-(Item-Condition))
 - [Fuel](https://github.com/ignAlkanphel/Kryptonite/wiki/Fuel-(Item-Condition))
 - [Holder Condition](https://github.com/ignAlkanphel/Kryptonite/wiki/Holder-Condition-(Item-Condition))
 - [Item](https://github.com/ignAlkanphel/Kryptonite/wiki/Item-(Item-Condition))
