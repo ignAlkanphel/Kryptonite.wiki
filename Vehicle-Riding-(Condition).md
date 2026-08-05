@@ -1,4 +1,4 @@
-ID: `kryptonite:vehicle_passenger_recursive`
+ID: `kryptonite:vehicle_riding`
 
 Checks whether the `actor` entity is directly riding the `target` entity.
 
