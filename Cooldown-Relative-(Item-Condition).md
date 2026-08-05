@@ -9,3 +9,15 @@ The formula is `remainingCooldown / totalCooldown`.
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
 | `compare_to` | (Dynamic) Value | Value that is being compared against | true | / |
+
+### Examples
+
+```json
+{
+    "type": "kryptonite:durability_relative",
+    "comparator": ">=",
+    "compare_to": 0.9
+}
+```
+
+This example will check if the item has a durability of 90% or greater.
