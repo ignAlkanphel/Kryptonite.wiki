@@ -1,6 +1,6 @@
 ID: `kryptonite:block`
 
-Checks whether the block is of a certain type.
+Checks whether the block is of a specified type.
 
 ## Settings
 
