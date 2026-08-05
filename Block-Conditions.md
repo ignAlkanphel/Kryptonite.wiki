@@ -20,6 +20,7 @@ That context allows them to check blocks in the world.
 - [Is In Thunder](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-In-Thunder-(Block-Condition))
 - [Light Blocking](https://github.com/ignAlkanphel/Kryptonite/wiki/Light-Blocking-(Block-Condition))
 - [Movement Blocking](https://github.com/ignAlkanphel/Kryptonite/wiki/Movement-Blocking-(Block-Condition))
+- [NBT](https://github.com/ignAlkanphel/Kryptonite/wiki/NBT-(Block-Condition))
 - [Replaceable](https://github.com/ignAlkanphel/Kryptonite/wiki/Replaceable-(Block-Condition))
 - [Water Loggable](https://github.com/ignAlkanphel/Kryptonite/wiki/Water-Loggable-(Block-Condition))
 
