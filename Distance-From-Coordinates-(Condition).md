@@ -1,0 +1,31 @@
+ID: `kryptonite:distance_from_coordinates`
+
+Checks and compares the distance of the entity's current position to the specified coordinates.
+
+## Settings
+
+| Key | Type | Description | Required | Fallback |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| `reference` | `"world_spawn" "world_origin"` | The point to compare the distance to. | false | WORLD_ORIGIN |
+| `shape` | `"cube" "star" "sphere"` | Determines the shape of the check. | false | CUBE |
+| `round_to_digit` | Integer | If specified, rounds the result to the closest number with the specified amount of digits after the comma. Negative numbers also work (e.g: -2 rounds to multiples of 100). | false | / |
+| `offset` | Vector3d | If specified, determines how much the reference point should be offset. | false | / |
+| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Determines how the calculated distance (in blocks) should be compared to the specified value. | true | / |
+| `compare_to` | Double | The value at which the calculated distance (in blocks) will be compared to. | true | / |
+| `scale_reference_to_dimension` | Boolean | Whether to scale the reference coordinates to the current dimension. | false | true |
+| `scale_distance_to_dimension` | Boolean | Whether to scale the calculated distance to the current dimension. | false | false |
+| `ignore_x` | Boolean | If to consider the x-axis to be 0. | false | false |
+| `ignore_y` | Boolean | If to consider the y-axis to be 0. | false | false |
+| `ignore_z` | Boolean | If to consider the z-axis to be 0. | false | false |
+
+### Examples
+
+```json
+{
+    "type": "kryptonite:distance_from_coordinates"
+    "comparator": "<=",
+    "compare_to": 10.0
+}
+```
+
+This example will check if the entity is within a 10 blocks radius relative to the specified coordinates (X: 0, Y: 0, Z: 0).
