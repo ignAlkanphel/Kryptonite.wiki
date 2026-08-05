@@ -19,3 +19,5 @@ That context allows them to check the properties of a dimension.
 - [Logical Height](https://github.com/ignAlkanphel/Kryptonite/wiki/Logical-Height-(Dimension-Condition))
 - [Min Y](https://github.com/ignAlkanphel/Kryptonite/wiki/Min-Y-(Dimension-Condition))
 - [Monster Settings](https://github.com/ignAlkanphel/Kryptonite/wiki/Monster-Settings-(Dimension-Condition))
+- [Skybox](https://github.com/ignAlkanphel/Kryptonite/wiki/Skybox-(Dimension-Condition))
+- [Timelines](https://github.com/ignAlkanphel/Kryptonite/wiki/Timelines-(Dimension-Condition))
