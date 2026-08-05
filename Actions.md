@@ -13,3 +13,4 @@ See also: https://docs-preview.threetag.net/docs/logic/actions
 - [Equipment](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipment-(Action))
 - [Explode](https://github.com/ignAlkanphel/Kryptonite/wiki/Explode-(Action))
 - [Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Game-Event-(Action))
+- [Vehicle Dismount](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Dismount-(Action))
