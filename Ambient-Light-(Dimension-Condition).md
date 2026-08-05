@@ -19,7 +19,7 @@ Checks the ambient light level of the dimension.
 } 
 ```
 
-This example will check if the ambient light is equal to the vanilla overworld settings.
+This example will check if the ambient light is equal to the default Overworld settings.
 
 ```json
 {
@@ -29,4 +29,4 @@ This example will check if the ambient light is equal to the vanilla overworld s
 } 
 ```
 
-This example will check if the ambient light is equal to the vanilla end settings.
+This example will check if the ambient light is equal to the default End settings.
