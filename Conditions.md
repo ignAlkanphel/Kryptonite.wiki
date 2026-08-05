@@ -6,6 +6,7 @@ See also: https://docs-preview.threetag.net/docs/logic/conditions
 
 - [Advancement](https://github.com/ignAlkanphel/Kryptonite/wiki/Advancement-(Condition))
 - [Air](https://github.com/ignAlkanphel/Kryptonite/wiki/Air-(Condition))
+- [Attribute](https://github.com/ignAlkanphel/Kryptonite/wiki/Attribute-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
 - [Has UUID](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-UUID-(Condition))
 - [Is Effect Possible](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Effect-Possible-(Condition))
