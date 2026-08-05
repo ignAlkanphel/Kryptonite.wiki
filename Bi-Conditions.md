@@ -5,6 +5,7 @@ Who is which is determined by the `ability/condition/action` that provide this t
 
 # List
 
-- Attacker
+- [Attacker](https://github.com/ignAlkanphel/Kryptonite/wiki/Attacker-(Bi-Condition))
+- [Attack Target](https://github.com/ignAlkanphel/Kryptonite/wiki/Attack-Target-(Bi-Condition))
 
 # Meta
