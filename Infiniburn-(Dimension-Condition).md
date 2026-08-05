@@ -1,4 +1,4 @@
-Checks the infiniburn block tag used by the dimension.
+Checks the infiniburn block tag used by the dimension, which makes fire burn on those blocks indefinitely.
 
 ## Settings
 
