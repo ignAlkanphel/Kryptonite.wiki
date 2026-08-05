@@ -9,4 +9,4 @@ That context allows them to check the properties of a dimension.
 - [Cardinal Light](https://github.com/ignAlkanphel/Kryptonite/wiki/Cardinal-Light-(Dimension-Condition))
 - [Coordinate Scale](https://github.com/ignAlkanphel/Kryptonite/wiki/Coordinate-Scale-(Dimension-Condition))
 - [Default Clock](https://github.com/ignAlkanphel/Kryptonite/wiki/Default-Clock-(Dimension-Condition))
-- [Dimension](https://github.com/ignAlkanphel/Kryptonite/wiki/Dimmension-(Dimension-Condition))
+- [Dimension](https://github.com/ignAlkanphel/Kryptonite/wiki/Dimension-(Dimension-Condition))
