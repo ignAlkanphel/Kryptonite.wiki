@@ -1,6 +1,6 @@
 ID: `kryptonite:attributes`
 
-Checks the environment attributes of the current dimension.
+Checks the environment attributes of the current dimension the entity is in.
 
 | Note |
 | ---- |
