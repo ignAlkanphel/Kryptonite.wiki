@@ -4,7 +4,7 @@ Checks the number of entities within a radius.
 
 | Note |
 | ---- |
-| In the context of this ability, the `actor` is the entity with this ability & the `target` is the entity being counted. |
+| In the context of this ability, the `target` is the entity being counted. |
 
 ## Settings
 
