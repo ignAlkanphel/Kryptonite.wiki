@@ -7,7 +7,6 @@
 ### Abilities
 
 - [Abilities](https://github.com/ignAlkanphel/Kryptonite/wiki/Abilities)
-
 - [JSON Examples](https://github.com/ignAlkanphel/Kryptonite/wiki/Json-Examples)
 
 ***
