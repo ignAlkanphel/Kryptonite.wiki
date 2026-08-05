@@ -20,4 +20,4 @@ Checks the NBT of a block entity.
 }
 ```
 
-This example will check if the block entity has the custom name of `Test Chest` and contains no items.
+This example will check if the block entity has the custom name of `Test Chest` and has no items inside.
