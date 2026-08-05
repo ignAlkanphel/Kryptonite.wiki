@@ -1,6 +1,6 @@
 ID: `kryptonite:game_event`
 
-Emits the specified game events at the entity's position. See: https://minecraft.wiki/w/Vibration
+Emits the specified game events at the entity's position.
 
 | Note |
 | ---- |
