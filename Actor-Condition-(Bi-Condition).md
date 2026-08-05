@@ -1,4 +1,4 @@
-ID: `kryptonite:distance`
+ID: `kryptonite:actor_condition`
 
 Checks if the actor entity fulfills the specified conditions.
 
