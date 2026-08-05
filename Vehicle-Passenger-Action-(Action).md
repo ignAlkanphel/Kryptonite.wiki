@@ -24,4 +24,4 @@ Runs actions on the passenger of the entity/entities being ridden.
 }
 ```
 
-This example will heal all entities that are currently riding the entity that run this action.
+This example will heal all entities that are currently riding the entity that run the 'actions'.
