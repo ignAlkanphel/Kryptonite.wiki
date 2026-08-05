@@ -2,6 +2,10 @@ ID: `kryptonite:explode`
 
 Creates an explosion at the block's position.
 
+| Note |
+| ---- |
+| See also: https://minecraft.wiki/w/Explosion |
+
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
