@@ -12,3 +12,15 @@ Checks the current real-life date and time. Omitted fields are ignored.
 | `hour` | Integer (Dynamic) Value (0 ~ 23) | The hour to match. | false | / |
 | `minute` | Integer (Dynamic) Value (0 ~ 59) | The minute to match. | false | / |
 | `second` | Integer (Dynamic) Value (0 ~ 59) | The second to match. | false | / |
+
+### Examples
+
+```json
+{
+    "type": "kryptonite:calendar",
+    "month": 7,
+    "day": 8
+}
+```
+
+This example will check if it is July 8th.
