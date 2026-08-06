@@ -6,6 +6,8 @@
 
 - [Action On Item Drop](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Drop-(Ability))
 - [Action On Item Fished](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Fished-(Ability))
+- [Action On Item Pickup](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Pickup-(Ability))
+- [Action On Item Swap](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Swap-(Ability))
 - [Action On Item Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Use-(Ability))
 - [Action On Jump](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Jump-(Ability))
 - [Action On Land](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Land-(Ability))
