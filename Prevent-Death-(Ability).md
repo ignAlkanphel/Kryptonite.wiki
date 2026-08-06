@@ -1,4 +1,4 @@
-ID: `kryptonite:prevent_totem_use`
+ID: `kryptonite:prevent_death`
 
 Prevents the entity from dying. Damage that kills will instead reduce health to 1/2 a heart.
 
