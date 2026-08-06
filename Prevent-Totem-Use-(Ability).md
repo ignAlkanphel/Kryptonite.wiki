@@ -27,10 +27,6 @@ This example will prevent a totem being activated and run a command when it is.
 ```json
 {
     "type": "kryptonite:prevent_totem_use",
-    "entity_actions": {
-        "type": "palladium:run_command",
-        "command": "say Prevented totem use because you died via by Iron Golem!"
-    },
     "damage_conditions": {
         "type": "kryptonite:attacker",
         "conditions": {
@@ -41,4 +37,4 @@ This example will prevent a totem being activated and run a command when it is.
 }
 ```
 
-This example will prevent a totem being activated if the entity that has this ability was going to die from an `minecraft:iron_golem` entity
+This example will prevent a totem being activated if the entity that has this ability was killed by an `minecraft:iron_golem` entity
