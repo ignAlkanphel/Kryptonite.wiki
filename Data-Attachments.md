@@ -8,6 +8,7 @@ See also: https://docs-preview.threetag.net/docs/advanced/data-attachments
 
 > A `palladium:boolean` type data attachment that if true, will allow for the player to respawn immediately without the death screen showing.
 
+See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Immediate-Respawn-(Ability)
 
 ***
 
