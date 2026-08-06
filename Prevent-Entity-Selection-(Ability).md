@@ -21,3 +21,17 @@ Prevents entities from being selected/targeted by the crosshair.
 ```
 
 This example will prevent the `actor` player from selecting ALL `target` entities.
+
+```json
+{
+    "type": "kryptonite:prevent_entity_selection",
+    "bientity_conditions": {
+        "type": "kryptonite:target_condition",
+        "conditions": {
+            "type": "palladium:is_under_water"
+        }
+    }
+}
+```
+
+This example will prevent the `actor` player from selecting ALL `target` entities that are under water.
