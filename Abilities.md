@@ -11,6 +11,7 @@
 - [Intangibility](https://github.com/ignAlkanphel/Kryptonite/wiki/Intangibility-(Ability))
 - [Freeze](https://github.com/ignAlkanphel/Kryptonite/wiki/Freeze-(Ability))
 - [Prevent Block Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Selection-(Ability))
+- [Prevent Critical Hit](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Critical-Hit-(Ability))
 - [Prevent Damage](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Damage-(Ability))
 - [Prevent Death](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Death-(Ability))
 - [Prevent Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Collision-(Ability))
