@@ -34,3 +34,20 @@ Runs actions when a player swaps items between their main hand & off hand.
 ```
 
 This example will run a command if the player swaps a `minecraft:diamond` item in their mainhand with a `minecraft:coal` item in their offhand.
+
+```json
+{
+    "type": "kryptonite:action_on_item_swap",
+    "entity_actions": {
+        "type": "palladium:run_command",
+        "command": "say Dirt in off hand!"
+    },
+    "off_item_conditions": {
+        "type": "kryptonite:item",
+        "item": "minecraft:dirt"
+    },
+    "trigger": "off"
+}
+```
+
+This example will run a command if the player swaps a `minecraft:dirt` item to their offhand.
