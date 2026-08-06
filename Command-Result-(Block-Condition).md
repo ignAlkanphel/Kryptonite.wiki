@@ -1,7 +1,10 @@
 ID: `kryptonite:command_result`
 
 Compares the result of the specified command to the specified value at the position of the block. <br>
-This operates server-side.
+
+| Note |
+| ---- |
+| This operates server-side. |
 
 ## Settings
 
