@@ -13,6 +13,7 @@ Prevents critical hits being dealt.
 | `apply_to` | `"self" "other"` | If to prevent critical hits when attacking (`self`) or when being attacked (`other`). | true | / |
 | `bientity_actions` | Bi Action, Bi Action[] | If specified, these actions will be run on either or both the `actor` & `target` entities upon preventing critical hits. | false | / |
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, the ability will only prevent critical hits if these conditions are fulfilled by either or both the `actor` & the `target` entities. | false | / |
+
 ### Examples
 
 ```json
@@ -23,6 +24,15 @@ Prevents critical hits being dealt.
 ```
 
 This example will prevent you from dealing critical hits in general.
+
+```json
+{
+    "type": "kryptonite:prevent_critical_hit",
+    "apply_to": "other"
+}
+```
+
+This example will prevent other entities from dealing critical hits to you in general.
 
 {
     "type": "kryptonite:prevent_critical_hit",
