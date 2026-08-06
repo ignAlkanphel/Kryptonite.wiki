@@ -31,7 +31,7 @@ Runs actions when the player uses an item (e.g. drawing a bow or eating food).
 }
 ```
 
-This example will run a command upon the player finishing eating a `minecraft:apple` item using the `finish` trigger.
+This example will run a command upon the player finishing eating a `minecraft:apple` item, using the `finish` trigger.
 
 ```json
 {
@@ -50,4 +50,4 @@ This example will run a command upon the player finishing eating a `minecraft:ap
 }
 ```
 
-This example will run a command upon the player throwing a `minecraft:ender_pearl` item using the `instant` trigger.
+This example will run a command upon the player throwing a `minecraft:ender_pearl` item, using the `instant` trigger.
