@@ -10,4 +10,4 @@ Allows looking into the eyes of an enderman without angering it.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `frequency` | Bi Condition, Bi Condition[] | If specified, the 'actor' is only allowed to stare if the 'target' fulfills these conditions. | false | / |
+| `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, the `actor` is only allowed to stare if the `target` fulfills these conditions. | false | / |
