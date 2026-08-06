@@ -34,4 +34,4 @@ This example will prevent the `actor` player from selecting ALL `target` entitie
 }
 ```
 
-This example will prevent the `actor` player from selecting ALL `target` entities that are under water.
+This example will prevent the `actor` player from selecting `target` entities that are under water.
