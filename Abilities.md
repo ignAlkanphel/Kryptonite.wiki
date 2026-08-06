@@ -12,6 +12,7 @@
 - [Prevent Particles](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Particles-(Ability))
 - [Prevent Slowdown](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Slowdown-(Ability))
 - [Prevent Sprinting](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Sprinting-(Ability))
+- [Projectile Accuracy](https://github.com/ignAlkanphel/Kryptonite/wiki/Projectile-Accuracy-(Ability))
 - [Shaking](https://github.com/ignAlkanphel/Kryptonite/wiki/Shaking-(Ability))
 
 # Compat
