@@ -25,6 +25,7 @@
 - [Prevent Entity Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Selection-(Ability))
 - [Prevent Farmland Trample](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Farmland-Trample-(Ability))
 - [Prevent Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Game-Event-(Ability))
+- [Prevent Healing](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Healing-(Ability))
 - [Prevent Item Pickup](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Item-Pickup-(Ability))
 - [Prevent Item Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Item-Use-(Ability))
 - [Prevent Mob Aggro](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Mob-Aggro-(Ability))
