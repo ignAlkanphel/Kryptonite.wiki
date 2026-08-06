@@ -24,6 +24,7 @@
 - [Prevent Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Collision-(Ability))
 - [Prevent Entity Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Selection-(Ability))
 - [Prevent Farmland Trample](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Farmland-Trample-(Ability))
+- [Prevent Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Game-Event-(Ability))
 - [Prevent Mob Aggro](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Mob-Aggro-(Ability))
 - [Prevent Particles](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Particles-(Ability))
 - [Prevent Slowdown](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Slowdown-(Ability))
