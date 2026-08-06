@@ -1,6 +1,6 @@
 ID: `kryptonite:prevent_block_selection`
 
-Prevents the selection of blocks. <br>
+Prevents the selection of blocks. <br><br>
 The player won't be able to mine or interact with said blocks; meaning actions will pass through to whatever is behind said blocks.
 
 ## Settings
