@@ -38,4 +38,4 @@ This example will prevent the `target` entity from being aggroed from ALL `actor
 }
 ```
 
-This example will prevent the `target` entity from being aggroed by `minecraft:bee` entities and they will no longer be aggro if they were before this ability was enabled.
+This example will prevent the `target` entity from being aggroed by `minecraft:bee` `actor` entities and they will no longer be aggro if they were before this ability was enabled.
