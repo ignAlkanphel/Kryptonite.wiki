@@ -6,6 +6,7 @@
 
 - [Action On Item Drop](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Drop-(Ability))
 - [Action On Item Fished](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Fished-(Ability))
+- [Action On Item Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Use-(Ability))
 - [Action On Jump](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Jump-(Ability))
 - [Action On Land](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Land-(Ability))
 - [Allow Enderman Stare](https://github.com/ignAlkanphel/Kryptonite/wiki/Allow-Enderman-Stare-(Ability))
