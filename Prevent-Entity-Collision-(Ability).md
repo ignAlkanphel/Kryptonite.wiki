@@ -20,5 +20,5 @@ Prevents the entity from colliding with other entities.
 }
 ```
 
-This example will prevent the `actor` from colliding with ALL `target` entities.
+This example will prevent the `actor` entity from colliding with ALL `target` entities.
 
