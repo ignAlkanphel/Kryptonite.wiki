@@ -37,4 +37,4 @@ This example will prevent a totem being activated and run a command when it is.
 }
 ```
 
-This example will prevent a totem being activated if the entity that has this ability was killed by an `minecraft:iron_golem` entity.
+This example will prevent a totem being activated if the entity was killed by an `minecraft:iron_golem` entity.
