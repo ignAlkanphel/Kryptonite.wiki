@@ -34,6 +34,7 @@ This example will prevent you from dealing critical hits in general.
 
 This example will prevent other entities from dealing critical hits to you in general.
 
+```json
 {
     "type": "kryptonite:prevent_critical_hit",
     "apply_to": "self",
@@ -52,5 +53,6 @@ This example will prevent other entities from dealing critical hits to you in ge
         }
     }
 }
+```
 
 This example will prevent you from dealing critical hits to the `target` entity `minecraft:villager` and run a command on you (the `actor`) when it is prevented.
