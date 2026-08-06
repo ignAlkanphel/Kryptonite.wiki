@@ -15,7 +15,7 @@ Explanation of some JSON fields that are used in abilities, conditions, and acti
 | consume | Indicates that the action is performed but the actor's hand is not swung. |
 | fail | Indicates that the action is not performed and prevents other actions from performing. |
 | pass | Indicates that the action is not performed but allows other actions to perform. |
-| try_with_empty_hand| placeholder |
+| try_with_empty_hand | I have no idea. |
 
 ***
 
