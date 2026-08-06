@@ -9,7 +9,7 @@
 - [Allow Enderman Stare](https://github.com/ignAlkanphel/Kryptonite/wiki/Allow-Enderman-Stare-(Ability))
 - [Immediate Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Immediate-Respawn-(Ability))
 - [Freeze](https://github.com/ignAlkanphel/Kryptonite/wiki/Freeze-(Ability))
-- [Prevent Block Place](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Place-(Ability))
+- [Prevent Block Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Selection-(Ability))
 - [Prevent Particles](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Particles-(Ability))
 - [Prevent Slowdown](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Slowdown-(Ability))
 - [Prevent Sprinting](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Sprinting-(Ability))
