@@ -12,6 +12,7 @@
 - [Action On Jump](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Jump-(Ability))
 - [Action On Land](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Land-(Ability))
 - [Action On Mount](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Mount-(Ability))
+- [Action On Tame](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Tame-(Ability))
 - [Allow Enderman Stare](https://github.com/ignAlkanphel/Kryptonite/wiki/Allow-Enderman-Stare-(Ability))
 - [Immediate Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Immediate-Respawn-(Ability))
 - [Intangibility](https://github.com/ignAlkanphel/Kryptonite/wiki/Intangibility-(Ability))
