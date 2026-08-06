@@ -16,4 +16,16 @@ Prevents the player from using items. (right-click actions such as eating food, 
 }
 ```
 
-This example will prevent the usage of items in general.
+This example will prevent the player from using items in general.
+
+```json
+{
+    "type": "kryptonite:prevent_item_use",
+    "item_conditions": {
+      "type": "kryptonite:item",
+      "item": "minecraft:bow"
+    }
+}
+```
+
+This example will prevent the player from using a `minecraft:bow`.
