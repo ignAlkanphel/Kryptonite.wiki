@@ -28,4 +28,4 @@ This example will prevent the player from using items in general.
 }
 ```
 
-This example will prevent the player from using a `minecraft:bow`.
+This example will prevent the player from using a `minecraft:bow` item.
