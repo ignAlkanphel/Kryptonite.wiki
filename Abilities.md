@@ -7,6 +7,7 @@
 - [Action On Jump](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Jump-(Ability))
 - [Action On Land](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Land-(Ability))
 - [Allow Enderman Stare](https://github.com/ignAlkanphel/Kryptonite/wiki/Allow-Enderman-Stare-(Ability))
+- [Immediate Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Immediate-Respawn-(Ability))
 - [Freeze](https://github.com/ignAlkanphel/Kryptonite/wiki/Freeze-(Ability))
 - [Prevent Particles](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Particles-(Ability))
 - [Prevent Slowdown](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Slowdown-(Ability))
