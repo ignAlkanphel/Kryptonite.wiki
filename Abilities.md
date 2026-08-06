@@ -21,6 +21,7 @@
 - [Prevent Critical Hit](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Critical-Hit-(Ability))
 - [Prevent Damage](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Damage-(Ability))
 - [Prevent Death](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Death-(Ability))
+- [Prevent Effects](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Effects-(Ability))
 - [Prevent Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Collision-(Ability))
 - [Prevent Entity Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Selection-(Ability))
 - [Prevent Farmland Trample](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Farmland-Trample-(Ability))
