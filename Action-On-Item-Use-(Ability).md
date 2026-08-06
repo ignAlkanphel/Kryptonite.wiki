@@ -19,11 +19,11 @@ Runs actions when the player uses an item (e.g. drawing a bow or eating food).
     "type": "kryptonite:action_on_item_use",
     "entity_actions": {
         "type": "palladium:run_command",
-        "command": "say Stopped drawing bow!"
+        "command": "say Finished eating apple!"
     },
     "item_conditions": {
         "type": "kryptonite:item",
-        "item": "minecraft:bow"
+        "item": "minecraft:apple"
     },
     "trigger": [
         "finish"
@@ -31,7 +31,7 @@ Runs actions when the player uses an item (e.g. drawing a bow or eating food).
 }
 ```
 
-This example will run a command upon the player stopping their bow from being drawn using the `finish` trigger.
+This example will run a command upon the player finishing eating a `minecraft:apple` item using the `finish` trigger.
 
 ```json
 {
@@ -50,4 +50,4 @@ This example will run a command upon the player stopping their bow from being dr
 }
 ```
 
-This example will run a command upon the player throwing an ender pearl using the `instant` trigger.
+This example will run a command upon the player throwing a `minecraft:ender_pearl` item using the `instant` trigger.
