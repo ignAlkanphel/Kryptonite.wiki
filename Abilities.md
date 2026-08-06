@@ -8,6 +8,7 @@
 - [Action On Land](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Land-(Ability))
 - [Allow Enderman Stare](https://github.com/ignAlkanphel/Kryptonite/wiki/Allow-Enderman-Stare-(Ability))
 - [Immediate Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Immediate-Respawn-(Ability))
+- [Intangibility](https://github.com/ignAlkanphel/Kryptonite/wiki/Intangibility-(Ability))
 - [Freeze](https://github.com/ignAlkanphel/Kryptonite/wiki/Freeze-(Ability))
 - [Prevent Block Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Selection-(Ability))
 - [Prevent Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Collision-(Ability))
