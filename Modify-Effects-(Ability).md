@@ -4,7 +4,7 @@ Modifies the amplifier or duration for effects applied to the entity that has th
 
 | Note |
 | ---- |
-| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Setting-Types#value-modifiers |
+| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type) |
 
 ## Settings
 
