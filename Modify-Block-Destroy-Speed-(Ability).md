@@ -59,7 +59,7 @@ This example will make the player break blocks 90% slower than usual, which also
     "type": "kryptonite:modify_block_destroy_speed",
     "modifiers": {
         "operation": "set_total",
-        "amount": 0.1
+        "amount": 0.25
     },
     "block_conditions": {
         "type": "kryptonite:block",
