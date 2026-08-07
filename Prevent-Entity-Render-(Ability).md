@@ -65,4 +65,4 @@ This example will prevent the rendering of `minecraft:creeper` entities.
 }
 ```
 
-This example will use an Animation Timer to gradually have the entity become a 25% translucent.
+This example will use an Animation Timer to gradually have the entity become a 25% translucent instead of the change being instant.
