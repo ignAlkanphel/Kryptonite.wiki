@@ -1,5 +1,8 @@
 Explanation of some JSON fields that are used in abilities, conditions, and actions.
 
+# List
+- [Action Result](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-Result-(Setting-Type))
+
 ***
 
 # Action Result
