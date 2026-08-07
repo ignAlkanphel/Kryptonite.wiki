@@ -24,6 +24,7 @@
 - [Action On Wake Up](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Totem-Use-(Ability))
 - [Allow Enderman Stare](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Wake-Up-(Ability))
 - [Freeze](https://github.com/ignAlkanphel/Kryptonite/wiki/Freeze-(Ability))
+- [Glowing](https://github.com/ignAlkanphel/Kryptonite/wiki/Glowing-(Ability))
 - [Immediate Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Immediate-Respawn-(Ability))
 - [Intangibility](https://github.com/ignAlkanphel/Kryptonite/wiki/Intangibility-(Ability))
 - [Modify Block Destroy Speed](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Destroy-Speed-(Ability))
