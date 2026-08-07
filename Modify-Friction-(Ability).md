@@ -10,7 +10,7 @@ Modifies the friction multiplier of blocks the entity moves on.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `modifiers` | Value Modifier (amount*, operation*) | The modifiers to apply to the friction. | true | / |
+| `modifiers` | Value Modifier (amount*, operation*) | The modifiers to apply to the friction. | false | / |
 | `block_conditions` | Block Condition, Block Condition[] | If specified, the modifiers will only apply to blocks that fulfill these conditions. | false | / |
 
 ### Examples
