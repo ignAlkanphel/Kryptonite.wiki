@@ -4,7 +4,7 @@ Modifies the friction multiplier of blocks the entity moves on.
 
 | Note |
 | ---- |
-| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Setting-Types#value-modifiers |
+| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type) |
 
 ## Settings
 
