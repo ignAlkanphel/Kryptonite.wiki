@@ -26,4 +26,4 @@ Modifies how fast the player destroys blocks.
 }
 ```
 
-This example will allow the player to break `minecraft:bedrock` as if it was something like stone.
+This example will allow the player to break `minecraft:bedrock` block.
