@@ -6,4 +6,4 @@ If true, it will allow for the player to respawn immediately without the death s
 
 | Type | Sync With | Copy On Death |
 | ----------- | ----------- | ----------- |
-| `palladium:boolean` | `self` | true |
+| `palladium:boolean` | `none` | true |
