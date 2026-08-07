@@ -6,6 +6,7 @@
 
 - [Action On Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Entity-Collision-(Ability))
 - [Action On Farmland Trample](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Farmland-Trample-(Ability))
+- [Action On Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Game-Event-(Ability))
 - [Action On Item Drop](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Drop-(Ability))
 - [Action On Item Fished](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Fished-(Ability))
 - [Action On Item Pickup](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Pickup-(Ability))
