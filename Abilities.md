@@ -4,6 +4,7 @@
 
 # List
 
+- [Action On Death](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Death-(Ability))
 - [Action On Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Entity-Collision-(Ability))
 - [Action On Farmland Trample](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Farmland-Trample-(Ability))
 - [Action On Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Game-Event-(Ability))
