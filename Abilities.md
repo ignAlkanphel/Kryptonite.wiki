@@ -21,6 +21,7 @@
 - [Intangibility](https://github.com/ignAlkanphel/Kryptonite/wiki/Intangibility-(Ability))
 - [Modify Block Destroy Speed](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Destroy-Speed-(Ability))
 - [Modify Block Harvest](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Harvest-(Ability))
+- [Modify Block Render](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Render-(Ability))
 - [Prevent Block Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Selection-(Ability))
 - [Prevent Critical Hit](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Critical-Hit-(Ability))
 - [Prevent Damage](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Damage-(Ability))
