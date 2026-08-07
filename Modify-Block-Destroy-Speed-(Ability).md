@@ -30,4 +30,20 @@ Modifies how fast the player destroys blocks.
 }
 ```
 
-This example will allow the player to break `minecraft:bedrock` block.
+This example will allow the player to break `minecraft:netherrack` blocks 50% faster.
+
+```json
+{
+    "type": "kryptonite:modify_block_destroy_speed",
+    "modifiers": {
+        "operation": "set_total",
+        "amount": 0.1
+    },
+    "block_conditions": {
+        "type": "kryptonite:block",
+        "block": "minecraft:bedrock"
+    }
+}
+```
+
+This example will allow the player to break `minecraft:bedrock` blocks.
