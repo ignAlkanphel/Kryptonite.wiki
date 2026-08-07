@@ -2,6 +2,10 @@ ID: `kryptonite:modify_block_destroy_speed`
 
 Modifies how fast the player destroys blocks.
 
+| Note |
+| ---- |
+| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Setting-Types#value-modifiers |
+
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
