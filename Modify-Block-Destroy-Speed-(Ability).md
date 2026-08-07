@@ -52,7 +52,7 @@ This example will allow the player to break `minecraft:stone` blocks 35% faster.
 }
 ```
 
-This example will make the player break blocks 90% slower than usual, which also applies to blocks that can be mined instantly (which is handled by assigning a minimum value of `0.1` if the hardness value of the block is 0, which is the case for such blocks.)
+This example will make the player break blocks 90% slower than usual, which also applies to blocks that can be mined instantly (which is handled by assigning a minimum value of `0.1` if the hardness/destroy speed value of the block is 0, which is the case for such blocks.)
 
 ```json
 {
