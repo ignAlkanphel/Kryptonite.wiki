@@ -29,6 +29,7 @@
 - [Modify Block Destroy Speed](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Destroy-Speed-(Ability))
 - [Modify Block Harvest](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Harvest-(Ability))
 - [Modify Block Render](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Render-(Ability))
+- [Modify Effects](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Effects-(Ability))
 - [Modify Entity Type Tag](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Entity-Type-Tag-(Ability))
 - [Modify Fog Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Fog-Type-(Ability))
 - [Modify Friction](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Friction-(Ability))
