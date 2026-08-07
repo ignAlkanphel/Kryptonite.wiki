@@ -4,7 +4,7 @@ Modifies how fast the player destroys blocks.
 
 | Note |
 | ---- |
-| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Setting-Types#value-modifiers |
+| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type) |
 
 ## Settings
 
