@@ -30,6 +30,7 @@
 - [Modify Block Harvest](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Harvest-(Ability))
 - [Modify Block Render](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Render-(Ability))
 - [Modify Entity Type Tag](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Entity-Type-Tag-(Ability))
+- [Modify Fog Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Fog-Type-(Ability))
 - [Prevent Block Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Selection-(Ability))
 - [Prevent Critical Hit](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Critical-Hit-(Ability))
 - [Prevent Damage](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Damage-(Ability))
