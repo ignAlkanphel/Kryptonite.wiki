@@ -40,6 +40,7 @@
 - [Prevent Death](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Death-(Ability))
 - [Prevent Effects](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Effects-(Ability))
 - [Prevent Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Collision-(Ability))
+- [Prevent Entity Render](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Render-(Ability))
 - [Prevent Entity Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Selection-(Ability))
 - [Prevent Farmland Trample](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Farmland-Trample-(Ability))
 - [Prevent Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Game-Event-(Ability))
