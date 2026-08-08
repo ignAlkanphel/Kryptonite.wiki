@@ -1,4 +1,4 @@
-Determines which coordinate system is used for directions.
+A String that determines which coordinate system is used for directions.
 
 ## Settings
 
