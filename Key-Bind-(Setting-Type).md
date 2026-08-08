@@ -5,4 +5,4 @@ An Object which defines an in-game key bind.
 | Setting | Type | Description | Required | Fallback |
 | -------- | -------- | -------- | -------- | -------- |
 | `id` | String | The key binding id. | true | / |
-| `continuous` | Boolean | If true, the key will be declared as needing to be held down instead of pressed once by any field that uses this Setting Type. | false | false |
+| `continuous` | Boolean | If true, the key will be declared as needing to be held down instead of pressed once by any external field that uses it. | false | false |
