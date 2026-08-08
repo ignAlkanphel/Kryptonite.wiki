@@ -2,6 +2,12 @@ Block Conditions operate on the context: `BlockConditionContext(SavedBlockPositi
 
 That context allows them to check blocks in the world.
 
+# Supports
+
+- [AND](https://github.com/ignAlkanphel/Kryptonite/wiki/AND-(Block-Condition))
+- [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Block-Condition))
+- [NOT](https://github.com/ignAlkanphel/Kryptonite/wiki/NOT-(Block-Condition))
+
 # List
 
 - [Adjacent](https://github.com/ignAlkanphel/Kryptonite/wiki/Adjacent-(Block-Condition))
@@ -29,7 +35,4 @@ That context allows them to check blocks in the world.
 - [Water Loggable](https://github.com/ignAlkanphel/Kryptonite/wiki/Water-Loggable-(Block-Condition))
 
 # Meta
-- [AND](https://github.com/ignAlkanphel/Kryptonite/wiki/AND-(Block-Condition))
-- [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Block-Condition))
-- [NOT](https://github.com/ignAlkanphel/Kryptonite/wiki/NOT-(Block-Condition))
 - [Offset](https://github.com/ignAlkanphel/Kryptonite/wiki/Offset-(Block-Condition))
