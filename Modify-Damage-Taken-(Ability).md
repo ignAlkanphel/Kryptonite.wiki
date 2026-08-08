@@ -19,6 +19,8 @@ Modifies the amount of damage the entity that has this ability takes.
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, the specified actions/modifiers will only be run/applied if these conditions are fulfilled by either or both `actor` & `target` entities. | false | / |
 | `damage_conditions` | Damage Condition, Damage Condition[] | If specified, the specified modifiers and/or actions will only apply if the taken damage fulfills these conditions. | false | / |
 
+### Examples
+
 ```json
 {
     "type": "kryptonite:modify_damage_taken",
