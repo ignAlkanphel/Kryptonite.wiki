@@ -11,7 +11,7 @@ Compares the result of the specified command to the specified value at the posit
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `command` | String | The commands to run. | true | / |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | Comparison operator being used | true | / |
 | `compare_to` | Integer | Value that is being compared against | true | / |
 
 ### Examples
