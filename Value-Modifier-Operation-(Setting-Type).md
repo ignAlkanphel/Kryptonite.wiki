@@ -1,4 +1,4 @@
-A String used to specify the operation used for Value Modifiers.
+A String used to specify the operation used for [Value Modifiers](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type)).
 
 | Note |
 | ---- |
