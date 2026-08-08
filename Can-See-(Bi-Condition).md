@@ -6,5 +6,5 @@ Checks if the straight path from the actor entity's eyes to the target entity's 
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `shape_type` | `"collider" "outline" "visual" "falldamage_resetting"` | Determines how the raycast will handle blocks. | false | VISUAL |
-| `fluid_handling` | `"none" "source_only" "any" "water"` | Determines how the raycast will handle fluids. | false | NONE |
+| `shape_type` | [Shape Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Shape-Type-(Setting-Type)) | Determines how the raycast will handle blocks. | false | VISUAL |
+| `fluid_handling` | [Fluid Handling](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Handling-(Setting-Type)) | Determines how the raycast will handle fluids. | false | NONE |
