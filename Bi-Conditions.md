@@ -4,11 +4,11 @@ That context allows them to check against two entities; the `actor` & `target`. 
 Who is which is determined by the `ability/condition/action` that provide this type as a field.
 
 # Supports
+- [TRUE](https://github.com/ignAlkanphel/Kryptonite/wiki/TRUE-(Bi-Condition))
+- [FALSE](https://github.com/ignAlkanphel/Kryptonite/wiki/FALSE-(Bi-Condition))
 - [AND](https://github.com/ignAlkanphel/Kryptonite/wiki/AND-(Bi-Condition))
 - [NOT](https://github.com/ignAlkanphel/Kryptonite/wiki/NOT-(Bi-Condition))
 - [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Bi-Condition))
-- [TRUE](https://github.com/ignAlkanphel/Kryptonite/wiki/TRUE-(Bi-Condition))
-- [FALSE](https://github.com/ignAlkanphel/Kryptonite/wiki/FALSE-(Bi-Condition))
 
 # List
 
