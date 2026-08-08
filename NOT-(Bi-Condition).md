@@ -12,3 +12,37 @@ None of the given bi conditions must be true for this one to be true aswell.
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `bi_conditions` | Bi Condition, Bi Condition[] | List of bi conditions. | true | / |
+
+### Examples
+
+```json
+{
+    "type": "kryptonite:not",
+    "damage_conditions": [
+        {
+            "type": "kryptonite:owner"
+        },
+        {
+            "type": "kryptonite:can_see"
+        }
+    ]
+}
+```
+
+Using the defaults.
+
+```json
+{
+    "type": "palladium:not",
+    "conditions": [
+        {
+            "type": "kryptonite:owner"
+        },
+        {
+            "type": "kryptonite:can_see"
+        }
+    ]
+}
+```
+
+Using the aliases.
