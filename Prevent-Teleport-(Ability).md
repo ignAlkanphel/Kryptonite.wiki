@@ -10,7 +10,7 @@ Prevents teleporting by the specified sources for the entity that has this abili
 | `from_dimension_conditions` | Dimension Condition, Dimension Condition[] | If specified, these conditions must be fulfilled for when the entity is teleporting from the dimension. | false | / |
 | `to_dimension_conditions` | Dimension Condition, Dimension Condition[] | If specified, these conditions must be fulfilled for when the entity is teleporting to the dimension. | false | / |
 | `min_distance` | (Dynamic) Value | The minimum teleport distance required for prevention. Doesn't work for the `dimension_travel` source. | false | / |
-| `max_distance` | (Dynamic) Value | pppp | false | / |
+| `max_distance` | (Dynamic) Value | The maximum teleport distance required for prevention. Doesn't work for the `dimension_travel` source. | false | / |
 | `source` | [Teleport Source](https://github.com/ignAlkanphel/Kryptonite/wiki/Teleport-Source-(Setting-Type)) | true | / |
 
 ### Examples
