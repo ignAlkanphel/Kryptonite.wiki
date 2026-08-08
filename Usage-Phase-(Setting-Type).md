@@ -1,4 +1,5 @@
-A String that determines the phase when interacting with a block. The listed values are ordered by priority, with "block" being first and "item" being last.
+A String that determines the phase when interacting with a block. <br>
+The listed values are ordered by priority, with `block` being first and `item` being last.
 
 ## Settings
 
