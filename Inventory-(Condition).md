@@ -14,7 +14,7 @@ Checks and compares the inventory of the entity.
 | `item_conditions` | Item Condition, Item Condition[] | If specified, only account for items from the inventory that fulfill these conditions. | false | / |
 | `slots` | Slot Ranges | If specified, only items from these specified item slots are evaluated. | false | / |
 | `curios_slots` | String | If specified, these slots from the Curios mod are also evaluated (independently from the `slots` field). An empty list evaluates all Curios slots. If this field is not specified at all, Curios slots are not evaluated. | false | / |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Determines how the amount of items/stacks that were evaluated should be compared to the specified value. | false | GREATER_THAN |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | Determines how the amount of items/stacks that were evaluated should be compared to the specified value. | false | GREATER_THAN |
 | `compare_to` | Integer | The value at which the amount of items/stacks that were evaluated will be compared to. | false | 0 |
 
 ### Examples
