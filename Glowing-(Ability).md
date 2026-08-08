@@ -11,7 +11,7 @@ Use `self` mode to make the ability holder glow for others, `target` mode to mak
 | `entity_conditions` | Condition, Condition[] | If specified, filters which entities see the glow for `self` & which entities glow for `other`. | false | / |
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, the bi conditions filter. In the context of this field, the `actor` is the entity that has this ability & the `target` is the other entity. | false | / |
 | `use_teams` | (Dynamic) Value | If true, the team color overrides the glow color when applicable. | false | true |
-| `color` | (Dynamic) RGB Value | The RGB glow color to use. | false | / |
+| `color` | [(Dynamic) RGB Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-RGB-Value-Modifiers-(Setting-Type)) | The RGB glow color to use. | false | / |
 
 ### Examples
 
