@@ -12,3 +12,37 @@ At least one of the given bi conditions must be true for this one to be true asw
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `bi_conditions` | Bi Condition, Bi Condition[] | List of bi conditions. | true | / |
+
+### Examples
+
+```json
+{
+    "type": "kryptonite:or",
+    "damage_conditions": [
+        {
+            "type": "kryptonite:owner"
+        },
+        {
+            "type": "kryptonite:can_see"
+        }
+    ]
+}
+```
+
+Using the defaults.
+
+```json
+{
+    "type": "palladium:or",
+    "conditions": [
+        {
+            "type": "kryptonite:owner"
+        },
+        {
+            "type": "kryptonite:can_see"
+        }
+    ]
+}
+```
+
+Using the aliases.
