@@ -4,6 +4,8 @@ A String used to specify the operation used for [Value Modifiers](https://github
 | ---- |
 | The listed values are ordered based on the order of priority; with `add_base_early` being applied before the other modifiers and `set_total` being applied last. |
 
+## Settings
+
 ## Base Phase
 
 | Operation | Formula | Description |
