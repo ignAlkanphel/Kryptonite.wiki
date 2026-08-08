@@ -12,7 +12,7 @@ Creates an explosion.
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `destructible` | Block Condition, Block Condition[] | If specified, the blocks that fulfill these conditions CAN be destroyed by the explosion. | false | / |
 | `indestructible` | Block Condition, Block Condition[] | If specified, the blocks that fulfill these conditions can NOT be destroyed by the explosion. | false | / |
-| `destruction_type` | `"none" "block" "mob" "tnt" "trigger"` | How the explosion interacts with blocks. | false | BLOCK |
+| `destruction_type` | [Destruction Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Destruction-Type-(Action-Result)) | How the explosion interacts with blocks. | false | BLOCK |
 | `damage_bientity_conditions` | Bi Condition, Bi Condition[] | If specified, determines if an entity will be damaged by the explosion if these conditions are fulfilled. In the context of this field, the `actor` is the entity who ran this action & the `target` is the entity in the explosion radius. | false | / |
 | `damage_self` | (Dynamic) Value | If the entity that triggered the explosion also takes damage from it. | false | true |
 | `create_fire` | (Dynamic) Value | If the explosion creates fire (e.g. a ghast fireball). | false | false |
