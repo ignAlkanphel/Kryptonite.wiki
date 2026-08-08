@@ -50,6 +50,7 @@
 - [Prevent Item Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Item-Use-(Ability))
 - [Prevent Mob Aggro](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Mob-Aggro-(Ability))
 - [Prevent Particles](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Particles-(Ability))
+- [Prevent Sleeping](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Sleeping-(Ability))
 - [Prevent Slowdown](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Slowdown-(Ability))
 - [Prevent Sprinting](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Sprinting-(Ability))
 - [Prevent Totem Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Totem-Use-(Ability))
