@@ -1,4 +1,5 @@
-The operation used by modifier types. The listed values are ordered based on the order of priority; with add_base_early being applied before the other modifiers and set_total being applied last.
+The operation used by modifier types. <br><br>
+The listed values are ordered based on the order of priority; with `add_base_early` being applied before the other modifiers and `set_total` being applied last.
 
 ## Base Phase
 
