@@ -1,4 +1,4 @@
-Used to indicate the result of a certain action.
+A String used to indicate the result of a certain action.
 
 ## Settings
 
