@@ -6,7 +6,7 @@ Checks and compares the height of the dimension.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | Comparison operator being used | true | / |
 | `compare_to` | Integer (16 ~ 4064) | Value that is being compared against | true | / |
 
 ### Examples
