@@ -6,7 +6,7 @@ Modifies the amount of health you get from all sources of healing (e.g natural r
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `modifiers` | Value Modifier (amount*, operation*) | The modifiers to apply to the healing. | true | / |
+| `modifiers` | [Value Modifier (amount*, operation*)](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type)) | The modifiers to apply to the healing. | true | / |
 
 ### Examples
 
