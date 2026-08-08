@@ -6,7 +6,7 @@ Prevents teleporting by the specified sources for the entity that has this abili
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `entity_actions` | Action, Action[] | If specified, these modifiers will be applied to the destroy speed. | false | / |
+| `entity_actions` | Action, Action[] | The actions to run on the entity upon teleportation being prevented. | false | / |
 | `from_dimension_conditions` | Dimension Condition, Dimension Condition[] | If specified, these conditions must be fulfilled for when the entity is teleporting from the dimension. | false | / |
 | `to_dimension_conditions` | Dimension Condition, Dimension Condition[] | If specified, these conditions must be fulfilled for when the entity is teleporting to the dimension. | false | / |
 | `min_distance` | (Dynamic) Value | The minimum teleport distance required for prevention. Doesn't work for the `dimension_travel` source. | false | / |
