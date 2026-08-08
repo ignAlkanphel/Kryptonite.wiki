@@ -4,13 +4,13 @@ Modifies the friction multiplier of blocks the entity moves on.
 
 | Note |
 | ---- |
-| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type) |
+| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-(Setting-Type) |
 
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `modifiers` | [Value Modifier (amount*, operation*)](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type)) | The modifiers to apply to the friction. | false | / |
+| `modifiers` | [Value Modifier (amount*, operation*)](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-(Setting-Type)) | The modifiers to apply to the friction. | false | / |
 | `block_conditions` | Block Condition, Block Condition[] | If specified, the modifiers will only apply to blocks that fulfill these conditions. | false | / |
 
 ### Examples
