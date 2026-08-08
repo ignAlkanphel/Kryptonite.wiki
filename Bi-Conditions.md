@@ -7,6 +7,8 @@ Who is which is determined by the `ability/condition/action` that provide this t
 - [AND](https://github.com/ignAlkanphel/Kryptonite/wiki/AND-(Bi-Condition))
 - [NOT](https://github.com/ignAlkanphel/Kryptonite/wiki/NOT-(Bi-Condition))
 - [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Bi-Condition))
+- [True](https://github.com/ignAlkanphel/Kryptonite/wiki/True-(Bi-Condition))
+- [False](https://github.com/ignAlkanphel/Kryptonite/wiki/False-(Bi-Condition))
 
 # List
 
