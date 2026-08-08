@@ -12,7 +12,7 @@ Runs bi actions on all entities within a specified radius. <br>
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `bientity_actions` | Bi Action, Bi Action[] | These actions will be run on each entity in range. | true | / |
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, the entities must fulfill these conditions for the actions to run on them. | false | / |
-| [`shape`](https://github.com/ignAlkanphel/Kryptonite/wiki/Shape-(Setting-Type)) | `"cube" "star" "sphere"` | The shape of the area. | false | CUBE |
+| `shape` | [Shape](https://github.com/ignAlkanphel/Kryptonite/wiki/Shape-(Setting-Type)) | The shape of the area. | false | CUBE |
 | `radius` | (Dynamic) Value | The radius of the area. | false | 16 |
 | `include_actor` | (Dynamic) Value | If the `actor` entity should be included as a target. | false | 16 |
 
