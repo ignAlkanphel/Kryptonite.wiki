@@ -1,4 +1,4 @@
-Determines how raycasts will handle fluids.
+A String that determines how raycasts will handle fluids.
 
 ## Settings
 
