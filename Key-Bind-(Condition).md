@@ -6,7 +6,7 @@ Checks if the player is pressing the specified keybinding.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `key` | Keybind ID | The keybinding to check. | true | / |
+| `key` | [Key Bind](https://github.com/ignAlkanphel/Kryptonite/wiki/Key-Bind-(Setting-Type)) | The keybinding to check. | true | / |
 
 ```json
 {
