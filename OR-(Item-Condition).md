@@ -12,3 +12,37 @@ At least one of the given item conditions must be true for this one to be true a
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `item_conditions` | Item Condition, Item Condition[] | List of item conditions. | true | / |
+
+### Examples
+
+```json
+{
+    "type": "kryptonite:or",
+    "item_conditions": [
+        {
+            "type": "kryptonite:enchantable"
+        },
+        {
+            "type": "kryptonite:smeltable"
+        }
+    ]
+}
+```
+
+Using the defaults.
+
+```json
+{
+    "type": "palladium:or",
+    "conditions": [
+        {
+            "type": "kryptonite:enchantable"
+        },
+        {
+            "type": "kryptonite:smeltable"
+        }
+    ]
+}
+```
+
+Using the aliases.
