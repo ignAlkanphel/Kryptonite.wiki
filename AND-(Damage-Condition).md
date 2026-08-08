@@ -1,7 +1,7 @@
 ID: `kryptonite:and`
 
 Allows you to group multiple damage conditions into one using the AND logic. <br>
-All of the given block conditions must be true for this one to be true aswell.
+All of the given damage conditions must be true for this one to be true aswell.
 
 | Note |
 | ---- |
