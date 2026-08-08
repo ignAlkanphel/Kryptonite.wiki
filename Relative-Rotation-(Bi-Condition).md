@@ -9,7 +9,7 @@ Compares the rotation angle of the actor entity to the target entity.
 | `actor_rotation` | `"head" "body"` | Determines the initial point of the rotation for the actor. | false | HEAD |
 | `target_rotation` | `"head" "body"` | Determines the initial point of the rotation for the target. | false | BODY |
 | `axes` | `"x" "y" "z"` | The axes to get the angle values to calculate, and compare to. | false | [x, y, z] |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Determines how the calculated angle value should be compared to the specified value. | true | / |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | Determines how the calculated angle value should be compared to the specified value. | true | / |
 | `compare_to` | (Dynamic) Value | The value at which the calculated angle value will be compared to. | true | / |
 
 ### Examples
