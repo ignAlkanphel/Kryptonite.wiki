@@ -79,4 +79,5 @@
 - [Shaking](https://github.com/ignAlkanphel/Kryptonite/wiki/Shaking-(Ability))
 
 # Compat
+- [Dynamic Lights](https://github.com/ignAlkanphel/Kryptonite/wiki/Dynamic-Lights-(Ability))
 - [Shoulder Surfing](https://github.com/ignAlkanphel/Kryptonite/wiki/Shoulder-Surfing-(Ability))
