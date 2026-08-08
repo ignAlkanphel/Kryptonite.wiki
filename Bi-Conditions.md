@@ -3,6 +3,11 @@ Bi Conditions operate on the context: `BiConditionContext(Entity actor, Entity t
 That context allows them to check against two entities; the `actor` & `target`. <br>
 Who is which is determined by the `ability/condition/action` that provide this type as a field.
 
+# Supports
+- [AND](https://github.com/ignAlkanphel/Kryptonite/wiki/AND-(Bi-Condition))
+- [NOT](https://github.com/ignAlkanphel/Kryptonite/wiki/NOT-(Bi-Condition))
+- [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Bi-Condition))
+
 # List
 
 - [Attacker](https://github.com/ignAlkanphel/Kryptonite/wiki/Attacker-(Bi-Condition))
