@@ -7,6 +7,7 @@ Explanation of some JSON fields that are used in abilities, conditions, and acti
 - [(Dynamic) RGBA Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-RGBA-Value-Modifiers-(Setting-Type))
 - [(Dynamic) Vector3d Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-Vector-3d-Value-(Setting-Type))
 - [(Dynamic) Vector3f Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-Vector-3f-Value-(Setting-Type))
+- [(Dynamic) Vector3i Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-Vector-3i-Value-(Setting-Type))
 
 # List
 - [Action Result](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-Result-(Setting-Type))
