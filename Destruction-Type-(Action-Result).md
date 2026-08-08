@@ -1,4 +1,4 @@
-Determines how an explosion affects the terrain.
+A String that determines how an explosion affects the terrain.
 
 ## Settings
 
