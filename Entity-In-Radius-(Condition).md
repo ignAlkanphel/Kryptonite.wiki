@@ -11,7 +11,7 @@ Checks the number of entities within a radius.
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, only target entities that fulfill these conditions will be counted. | / |
-| `shape` | `"cube" "star" "sphere"` | Shape of the area to search. | false | CUBE |
+| `shape` | [Shape](https://github.com/ignAlkanphel/Kryptonite/wiki/Shape-(Setting-Type)) | Shape of the area to search. | false | CUBE |
 | `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | false | GREATER_THAN |
 | `compare_to` | (Dynamic) Value | Value that is being compared against | false | 1 |
 | `radius` | (Dynamic) Value | The radius to search within. | true | / |
