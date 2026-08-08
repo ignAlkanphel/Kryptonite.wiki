@@ -6,7 +6,7 @@ Modifies how fast the player destroys blocks.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `modifiers` | [Value Modifier (amount*, operation*)](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type)) | If specified, these modifiers will be applied to the destroy speed. | false | / |
+| `modifiers` | [Value Modifier (amount*, operation*)](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-(Setting-Type)) | If specified, these modifiers will be applied to the destroy speed. | false | / |
 | `hardness_modifiers` | [Value Modifier (amount*, operation*)](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-(Setting-Type)) | If specified, these modifiers will be applied to the effective destroy speed value of the block while calculating the block's destroy speed. | false | / |
 | `block_conditions` | Block Condition, Block Condition[] | If specified, the modifiers will only apply to blocks that fulfill these conditions. | false | / |
 
