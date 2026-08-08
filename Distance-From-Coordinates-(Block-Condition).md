@@ -7,7 +7,7 @@ Checks and compares the distance of the block's current position to the specifie
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `reference` | `"world_spawn" "world_origin"` | The point to compare the distance to. | false | WORLD_ORIGIN |
-| `shape` | `"cube" "star" "sphere"` | Determines the shape of the check. | false | CUBE |
+| `shape` | [Shape](https://github.com/ignAlkanphel/Kryptonite/wiki/Shape-(Setting-Type)) | Determines the shape of the check. | false | CUBE |
 | `round_to_digit` | Integer | If specified, rounds the result to the closest number with the specified amount of digits after the comma. Negative numbers also work (e.g: -2 rounds to multiples of 100). | false | / |
 | `offset` | Vector3d | If specified, determines how much the reference point should be offset. | false | / |
 | `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Determines how the calculated distance (in blocks) should be compared to the specified value. | true | / |
