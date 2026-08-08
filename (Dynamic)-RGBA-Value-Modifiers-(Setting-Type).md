@@ -1,4 +1,4 @@
-Value-driven color channels that support an alpha channel.
+An Object of value-driven color channels that support an alpha channel.
 
 | Note |
 | ---- |
