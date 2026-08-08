@@ -43,3 +43,24 @@ This example will prevent the player from using blocks in general.
 ```
 
 This example will prevent the player from using a `minecraft:crafting_table` block and run a command when they attempt to.
+
+```json
+{
+    "type": "kryptonite:prevent_block_use",
+    "block_conditions": [
+      {
+        "type": "kryptonite:block",
+        "block": "minecraft:chest"
+      },
+      {
+        "type": "kryptonite:nbt",
+        "nbt": {
+          "Items": [],
+          "CustomName": "Test Chest"
+        }
+     }
+  ]
+}
+```
+
+This example will prevent the player from using a `minecraft:chest` block that has the custom name of `Test Chest` along with no items inside.
