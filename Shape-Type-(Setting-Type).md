@@ -1,4 +1,4 @@
-Determines how raycasts will handle blocks.
+A String that determines how raycasts will handle blocks.
 
 ## Settings
 
