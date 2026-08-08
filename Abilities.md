@@ -44,6 +44,7 @@
 - [Modify Healing](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Healing-(Ability))
 - [Modify Invulnerability Ticks](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Invulnerability-Ticks-(Ability))
 - [Modify Knockback](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Knockback-(Ability))
+- [Prevent Being Used](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Being-Used-(Ability))
 - [Prevent Block Place](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Place-(Ability))
 - [Prevent Block Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Selection-(Ability))
 - [Prevent Block Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Block-Use-(Ability))
