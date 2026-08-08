@@ -5,8 +5,8 @@ That context allows them to check blocks in the world.
 # Supports
 
 - [AND](https://github.com/ignAlkanphel/Kryptonite/wiki/AND-(Block-Condition))
-- [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Block-Condition))
 - [NOT](https://github.com/ignAlkanphel/Kryptonite/wiki/NOT-(Block-Condition))
+- [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Block-Condition))
 
 # List
 
