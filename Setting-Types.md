@@ -4,7 +4,7 @@ Explanation of some JSON fields that are used in abilities, conditions, and acti
 - [(Dynamic) RGB Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-RGB-Value-Modifiers-(Setting-Type))
 - [(Dynamic) RGBA Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-RGBA-Value-Modifiers-(Setting-Type))
 - [Value Modifiers](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifiers-(Setting-Type))
-- [Value Modifier Operation](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-Operations-(Setting-Type))
+- [Value Modifier Operation](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-Operation-(Setting-Type))
 
 # List
 - [Action Result](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-Result-(Setting-Type))
