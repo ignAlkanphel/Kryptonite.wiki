@@ -1,4 +1,4 @@
-Value-driven color channels.
+An Object of value-driven color channels.
 
 | Note |
 | ---- |
