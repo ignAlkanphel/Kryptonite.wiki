@@ -1,10 +1,10 @@
 ID: `kryptonite:action_on_entity_use`
 
-Runs actions when the player that has this ability places a block.
+Runs actions when the player that has this ability "uses" (right-clicks) an entity.
 
 | Note |
 | ---- |
-| The alias for the namespace of this condition is `palladium:or` <br> The alias for the field `bi_conditions` is `conditions` |
+| In the context of this ability, the `actor` is the entity that has the ability & the `target` is the entity that was "used" (right-clicked). |
 
 ## Settings
 
