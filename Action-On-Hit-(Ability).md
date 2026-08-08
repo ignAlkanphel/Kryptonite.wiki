@@ -4,7 +4,7 @@ Runs actions when the entity that has this ability hits another entity.
 
 | Note |
 | ---- |
-| In the context of this ability, the "actor" is the entity that has this ability & the `target` is the hit entity. |
+| In the context of this ability, the `actor` is the entity that has this ability & the `target` is the hit entity. |
 
 ## Settings
 
