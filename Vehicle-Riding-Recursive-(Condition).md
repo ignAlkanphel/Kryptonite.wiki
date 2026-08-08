@@ -11,7 +11,7 @@ Checks whether the `actor` entity is directly riding the `target` entity or the 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, these conditions must be fulfilled by either or both the `actor` & `target` entities. | false | / |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | How the amount of entities currently being ridden should be compared to the specified value. | false | GREATER_THAN |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | How the amount of entities currently being ridden should be compared to the specified value. | false | GREATER_THAN |
 | `compare_to` | (Dynamic) Value | The value at which the amount of entities currently being ridden will be compared to. | false | 1 |
 
 ### Examples
