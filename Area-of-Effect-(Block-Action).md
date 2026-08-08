@@ -8,7 +8,7 @@ Runs the specified block actions on all blocks within a radius.
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `block_actions` | Block Action, Block Action[] | The block actions to run on each block in range. | true | / |
 | `block_conditions` | Block Condition, Block Condition[] | If specified, these conditions must be fulfilled by the blocks in the radius. | true | / |
-| `shape` | "cube" "star" "sphere" | The shape of the area. | false | CUBE |
+| `shape` | [Shape](https://github.com/ignAlkanphel/Kryptonite/wiki/Shape-(Setting-Type)) | The shape of the area. | false | CUBE |
 | `radius` | (Dynamic) Value | The radius of the area. | false | 16 |
 
 ### Examples
