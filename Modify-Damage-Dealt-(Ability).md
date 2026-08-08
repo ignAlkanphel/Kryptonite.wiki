@@ -18,6 +18,8 @@ Modifies the amount of damage the entity that has this ability deals.
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, the specified actions/modifiers will only be run/applied if these conditions are fulfilled by either or both `actor` & `target` entities. | false | / |
 | `damage_conditions` | Damage Condition, Damage Condition[] | If specified, the specified actions/modifiers will only be run/applied if these conditions are fulfilled by the damage dealt by the `actor` entity. | false | / |
 
+### Examples
+
 ```json
 {
     "type": "kryptonite:modify_damage_dealt",
