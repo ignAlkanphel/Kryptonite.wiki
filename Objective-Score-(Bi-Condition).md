@@ -10,7 +10,7 @@ Compares the scoreboard objective scores of the actor & target entities.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | The comparison operator used between both scores. | false | EQUALS |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | The comparison operator used between both scores. | false | EQUALS |
 | `actor_objective` | String | The scoreboard objective to get from the actor entity. | true | / |
 | `target_objective` | String | The scoreboard objective to get from the target entity. | true | / |
 
