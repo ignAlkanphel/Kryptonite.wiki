@@ -1,6 +1,6 @@
 ID: `kryptonite:dynamic_lights`
 
-Allows the entity to emit light.
+Allows the player to emit light.
 
 | Note |
 | ---- |
