@@ -18,7 +18,7 @@ At least one of the given bi conditions must be true for this one to be true asw
 ```json
 {
     "type": "kryptonite:or",
-    "damage_conditions": [
+    "bi_conditions": [
         {
             "type": "kryptonite:owner"
         },
