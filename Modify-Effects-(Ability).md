@@ -2,10 +2,6 @@ ID: `kryptonite:modify_effects`
 
 Modifies the amplifier or duration for effects applied to the entity that has this ability.
 
-| Note |
-| ---- |
-| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-(Setting-Type) |
-
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
