@@ -6,6 +6,7 @@
 
 - [Action On Block Break](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Block-Break-(Ability))
 - [Action On Block Place](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Block-Place-(Ability))
+- [Action On Block Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Block-Use-(Ability))
 - [Action On Bone Meal](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Bone-Meal-(Ability))
 - [Action On Callback](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Callback-(Ability))
 - [Action On Critical Hit](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Critical-Hit-(Ability))
