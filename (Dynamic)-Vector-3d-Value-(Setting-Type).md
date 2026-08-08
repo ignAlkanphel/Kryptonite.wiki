@@ -1,4 +1,4 @@
-An Object that specifies the value-driven XYZ Vec3(d) coordinates of a certain point in space.
+An Object that specifies the value-driven XYZ Vec3 coordinates of a certain point in space.
 
 ## Settings
 
