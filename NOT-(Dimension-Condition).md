@@ -12,3 +12,37 @@ None of the given dimension conditions must be true for this one to be true aswe
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `dimension_conditions` | Dimension Condition, Dimension Condition[] | List of dimension conditions. | true | / |
+
+### Examples
+
+```json
+{
+    "type": "kryptonite:not",
+    "dimension_conditions": [
+        {
+            "type": "kryptonite:has_fixed_time"
+        },
+        {
+            "type": "kryptonite:has_ender_dragon_fight"
+        }
+    ]
+}
+```
+
+Using the defaults.
+
+```json
+{
+    "type": "palladium:not",
+    "conditions": [
+        {
+            "type": "kryptonite:has_fixed_time"
+        },
+        {
+            "type": "kryptonite:has_ender_dragon_fight"
+        }
+    ]
+}
+```
+
+Using the aliases.
