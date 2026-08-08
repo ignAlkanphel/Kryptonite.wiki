@@ -1,6 +1,4 @@
-A `Value`-driven color that supports an alpha channel.
-
-All are optional, and any omitted will default to `1.0` (white).
+Value-driven color channels.
 
 | Note |
 | ---- |
@@ -8,12 +6,11 @@ All are optional, and any omitted will default to `1.0` (white).
 
 ## Settings
 
-| Setting | Type | Default | Description |
-| -------- | -------- | -------- | ----------- |
-| `red` | `Value` | `1.0` | The value used for the red channel. |
-| `green` | `Value` | `1.0` | The value used for the green channel. |
-| `blue` | `Value` | `1.0` | The value used for the blue channel. |
-| `alpha` | `Value` | `1.0` | The value used for the alpha channel. |
+| Setting | Type | Description | Required | Fallback |
+| -------- | -------- | -------- | -------- | -------- |
+| `red` | `Value` | The value used for the red channel. | false | `1.0` |
+| `green` | `Value` | The value used for the green channel. | false | `1.0` |
+| `blue` | `Value` | The value used for the blue channel. | false | `1.0` |
 
 ## Examples
 
@@ -23,8 +20,7 @@ All are optional, and any omitted will default to `1.0` (white).
 {
   "red": 1.0,
   "green": 0.0,
-  "blue": 0.0,
-  "alpha": 1.0
+  "blue": 0.0
 }
 ```
 
