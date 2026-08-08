@@ -2,6 +2,11 @@ Item Conditions operate on the context: `ItemConditionContext(Level level, ItemS
 
 That context allows them to check an item stack & the world.
 
+# Supports
+- [AND](https://github.com/ignAlkanphel/Kryptonite/wiki/AND-(Item-Condition))
+- [NOT](https://github.com/ignAlkanphel/Kryptonite/wiki/NOT-(Item-Condition))
+- [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Item-Condition))
+
 # List
 
 - [Amount](https://github.com/ignAlkanphel/Kryptonite/wiki/Amount-(Item-Condition))
