@@ -16,10 +16,10 @@ Performs a raycast in the direction the entity is looking.
 | `bientity_conditions` | If specified, only entities fulfilling these conditions will be considered as valid raycast targets. | false | / |
 | `bientity_actions` | Bi Action, Bi Action[] | If specified, these actions will be run on either or both the `actor` or `target` entities. | false | / |
 | `block_actions` | Block Action, Block Action[] | If specified, these action will be run on the block the raycast has hit. | false | / |
-| `shape_type` | `"collider" "outline" "visual" "falldamage_resetting"` | How the raycast handles blocks. | false | OUTLINE |
-| `fluid_handling` | `"none" "source_only" "any" "water"` | How the raycast handles fluids. | false | ANY |
+| `shape_type` | [Shape Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Shape-Type-(Setting-Type)) | How the raycast handles blocks. | false | OUTLINE |
+| `fluid_handling` | [Fluid Handling](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Handling-(Setting-Type)) | How the raycast handles fluids. | false | ANY |
 | `direction` | Vector 3D | If specified, determines the direction of the raycast. Otherwise, defaults to the direction at the entity is facing (basically "local"). | false | / |
-| `space` | "world" | `"local" "local_horizontal" "local_horizontal_normalized" "velocity" "velocity_normalized" "velocity_horizontal" "velocity_horizontal_normalized"` | How the direction will be calculated. Only used if direction is specified. | false | WORLD |
+| `space` | [Space](https://github.com/ignAlkanphel/Kryptonite/wiki/Space-(Setting-Type)) | How the direction will be calculated. Only used if direction is specified. | false | WORLD |
 | `entity_distance` | Double | The raycast distance for entities when the `entity` field is true. If this field is omitted, uses the `distance` field & ENTITY_INTERACTION_RANGE attribute. | false | / |
 | `block_distance` | Double | The raycast distance for blocks when the `blocks` field is true. If this field is omitted, uses the `distance` field & BLOCK_INTERACTION_RANGE attribute. | false | / |
 | `distance` | Double | The maximum distance the raycast will travel. | false | / |
