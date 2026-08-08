@@ -11,7 +11,7 @@ Checks how many passengers (including the passengers' passengers) are currently 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, only increase the amount of passengers if either or both the `actor` entity/entities and the `target` entity fulfills these conditions. | false | / |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | How the amount of passengers (including the passengers' passengers) of the entity should be compared to the specified value. | false | GREATER_THAN |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | How the amount of passengers (including the passengers' passengers) of the entity should be compared to the specified value. | false | GREATER_THAN |
 | `compare_to` | (Dynamic) Value | The value at which the amount of passengers (including the passengers' passengers) of the entity will be compared to. | false | 1 |
 
 ### Examples
