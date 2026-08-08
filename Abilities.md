@@ -13,6 +13,7 @@
 - [Action On Critical Hit](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Critical-Hit-(Ability))
 - [Action On Death](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Death-(Ability))
 - [Action On Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Entity-Collision-(Ability))
+- [Action On Entity Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Entity-Use-(Ability))
 - [Action On Farmland Trample](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Farmland-Trample-(Ability))
 - [Action On Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Game-Event-(Ability))
 - [Action On Item Drop](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Item-Drop-(Ability))
