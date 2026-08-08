@@ -4,6 +4,7 @@
 
 # List
 
+- [Action On Being Used](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Being-Used-(Ability))
 - [Action On Block Break](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Block-Break-(Ability))
 - [Action On Block Place](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Block-Place-(Ability))
 - [Action On Block Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Block-Use-(Ability))
