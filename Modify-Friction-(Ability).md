@@ -2,10 +2,6 @@ ID: `kryptonite:modify_friction`
 
 Modifies the friction multiplier of blocks the entity moves on.
 
-| Note |
-| ---- |
-| See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-(Setting-Type) |
-
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
