@@ -6,7 +6,7 @@ Checks and compares the min Y of the dimension. This is the minimum height in wh
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | Comparison operator being used | true | / |
 | `compare_to` | Integer (-2032 ~ 2031) | Value that is being compared against | true | / |
 
 ### Examples
