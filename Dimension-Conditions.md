@@ -6,6 +6,11 @@ That context allows them to check the properties of a dimension.
 | ---- |
 | See also: https://github.com/ignAlkanphel/Kryptonite/wiki/Dimension-(Condition) |
 
+# Supports
+- [AND](https://github.com/ignAlkanphel/Kryptonite/wiki/AND-(Dimension-Condition))
+- [NOT](https://github.com/ignAlkanphel/Kryptonite/wiki/NOT-(Dimension-Condition))
+- [OR](https://github.com/ignAlkanphel/Kryptonite/wiki/OR-(Dimension-Condition))
+
 # List
 
 - [Ambient Light](https://github.com/ignAlkanphel/Kryptonite/wiki/Ambient-Light-(Dimension-Condition))
