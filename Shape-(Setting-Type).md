@@ -1,4 +1,4 @@
-Determines the shape of an area, which can be used for block positions and/or entities.
+A String that determines the shape of an area, which can be used for block positions and/or entities.
 
 ## Settings
 
