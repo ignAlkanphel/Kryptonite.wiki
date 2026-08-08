@@ -29,6 +29,7 @@
 - [Action On Totem Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Totem-Use-(Ability))
 - [Action On Wake Up](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Totem-Use-(Ability))
 - [Action When Damage Taken](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-When-Damage-Taken-(Ability))
+- [Action When Hit](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-When-Hit-(Ability))
 - [Allow Enderman Stare](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-On-Wake-Up-(Ability))
 - [Freeze](https://github.com/ignAlkanphel/Kryptonite/wiki/Freeze-(Ability))
 - [Game Event Listener](https://github.com/ignAlkanphel/Kryptonite/wiki/Game-Event-Listener-(Ability))
