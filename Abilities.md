@@ -54,6 +54,7 @@
 - [Prevent Entity Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Collision-(Ability))
 - [Prevent Entity Render](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Render-(Ability))
 - [Prevent Entity Selection](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Selection-(Ability))
+- [Prevent Entity Use](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Entity-Use-(Ability))
 - [Prevent Farmland Trample](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Farmland-Trample-(Ability))
 - [Prevent Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Game-Event-(Ability))
 - [Prevent Healing](https://github.com/ignAlkanphel/Kryptonite/wiki/Prevent-Healing-(Ability))
