@@ -16,6 +16,18 @@ Runs actions when the player that has this ability breaks a block.
 ```json
 {
     "type": "kryptonite:action_on_block_break",
+    "entity_actions": {
+        "type": "palladium:run_command",
+        "command": "say A block was broken!"
+    }
+}
+```
+
+This example will run a command on the player upon them breaking any block.
+
+```json
+{
+    "type": "kryptonite:action_on_block_break",
     "block_actions": {
         "type": "kryptonite:set_block",
         "block": {
