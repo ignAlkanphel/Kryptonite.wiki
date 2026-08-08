@@ -36,6 +36,7 @@
 - [Glowing](https://github.com/ignAlkanphel/Kryptonite/wiki/Glowing-(Ability))
 - [Immediate Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Immediate-Respawn-(Ability))
 - [Intangibility](https://github.com/ignAlkanphel/Kryptonite/wiki/Intangibility-(Ability))
+- [Keep Inventory](https://github.com/ignAlkanphel/Kryptonite/wiki/Keep-Inventory-(Ability))
 - [Modify Block Destroy Speed](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Destroy-Speed-(Ability))
 - [Modify Block Harvest](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Harvest-(Ability))
 - [Modify Block Render](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Render-(Ability))
