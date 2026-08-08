@@ -24,4 +24,4 @@ Allows preventing the (server) player from sleeping.
 }
 ```
 
-This example will prevent the player from sleeping in a `minecraft:yellow_bed` and display a message when they attempt to.
+This example will prevent the player from sleeping in a `minecraft:yellow_bed` block, and display a message when they attempt to.
