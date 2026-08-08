@@ -7,8 +7,8 @@ Checks and compares the enchantment level of an item.
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `enchantment` | Enchantment | The enchantment to check. If omitted, checks any enchantment. | false | / |
-| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | The fuel time value (in ticks) of the item stack should be compared to the value. | true | / |
-| `compare_to` | (Dynamic) Value | The value at which the fuel time value (in ticks) of the item stack will be compared to. | true | / |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | The comparison operator used to compare the enchantment level. | true | / |
+| `compare_to` | (Dynamic) Value | The enchantment level to compare against. | true | / |
 
 ### Examples
 
