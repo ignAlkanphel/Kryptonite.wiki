@@ -11,4 +11,4 @@ At least one of the given item conditions must be true for this one to be true a
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `item_conditions` | Item Condition, Item Condition[] | List of block conditions. | true | / |
+| `item_conditions` | Item Condition, Item Condition[] | List of item conditions. | true | / |
