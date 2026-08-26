@@ -30,6 +30,12 @@
 
 ***
 
+### Values
+
+- [Values](https://github.com/ignAlkanphel/Kryptonite/wiki/Values)
+
+***
+
 ### Miscellaneous
 
 - [Setting Types](https://github.com/ignAlkanphel/Kryptonite/wiki/Setting-Types)
