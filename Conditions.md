@@ -4,9 +4,7 @@
 
 # List
 
-- [Advancement](https://github.com/ignAlkanphel/Kryptonite/wiki/Advancement-(Condition))
 - [Air](https://github.com/ignAlkanphel/Kryptonite/wiki/Air-(Condition))
-- [Attribute](https://github.com/ignAlkanphel/Kryptonite/wiki/Attribute-(Condition))
 - [Block Breaking](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Breaking-(Condition))
 - [Block Collision](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Collision-(Condition))
 - [Block Collision Horizontal](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Collision-Horizontal-(Condition))
