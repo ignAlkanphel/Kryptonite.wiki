@@ -41,4 +41,5 @@
 - [Setting Types](https://github.com/ignAlkanphel/Kryptonite/wiki/Setting-Types)
 - [Particle Types](https://github.com/ignAlkanphel/Kryptonite/wiki/Particle-Types)
 - [Data Attachments](https://github.com/ignAlkanphel/Kryptonite/wiki/Data-Attachments)
+- [Attributes](https://github.com/ignAlkanphel/Kryptonite/wiki/Attributes)
 - [Tags](https://github.com/ignAlkanphel/Kryptonite/wiki/Tags)
