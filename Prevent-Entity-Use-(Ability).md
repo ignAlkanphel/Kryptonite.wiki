@@ -1,15 +1,18 @@
 ID: `kryptonite:prevent_entity_use`
 
-Prevents the player that has this ability from "using" (right-clicking) an entity and runs actions upon being prevented. 
+Prevents a player from "using" (right-clicking) an entity and runs actions upon being prevented.
 
 | Note |
 | ---- |
-| In the context of this ability, the `actor` is the entity that has this ability & the `target` is the entity that was "used" (right-clicked). |
+| In the context of this ability, the `actor` is the entity that did the "usage" action & the `target` is the entity that was "used". <br><br> Which one of them needs to have this ability is determined by "target_used". |
+
+In Apoli terms for the `target_used` parameter: `actor` would be for "Prevent Entity Use", and `target` would be for "Prevent Being Used"
 
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
+| `target_used` | `"actor" "target"` | Determines which entity needs to have this ability. If `actor`, the player with this ability is prevented from "using" an entity. If `target`, the entity with this ability is prevented from being "used" by a player. | false | `"actor"` |
 | `bientity_actions` | Bi Action, Bi Action[] | If specified, the actions will only be run if these conditions are fulfilled by either or both `actor` & `target` entities. | false | / |
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, the actions will only be run if these conditions are fulfilled by either or both `actor` & `target` entities. | false | / |
 | `held_item_actions` | Item Action, Item Action[] | If specified, these actions will be run on the item used by the `actor` entity for right-clicking the `target` entity. | false | / |
@@ -44,3 +47,19 @@ This example will prevent the player from "using" entities in general.
 ```
 
 This example will prevent the player from "using" a `minecraft:pig` entity.
+
+```json
+{
+    "type": "kryptonite:prevent_entity_use",
+	"target_used": "target",
+    "bientity_actions": {
+        "type": "kryptonite:actor_action",
+        "actions": {
+            "type": "palladium:run_command",
+            "command": "title @s actionbar {\"text\": \"Entity cannot be interacted with!\", \"color\": \"red\"}"
+        }
+    }
+}
+```
+
+This example will prevent being used in general, and runs a command for the `actor` when an attempt is made to.
