@@ -4,7 +4,9 @@ Runs actions when a player "uses" (right-clicks) an entity.
 
 | Note |
 | ---- |
-| In the context of this ability, the `actor` is the entity that did the "usage" action & the `target` is the entity that was "used". <br> Which one of them needs to have this ability is determined by `target_used`. |
+| In the context of this ability, the `actor` is the entity that did the "usage" action & the `target` is the entity that was "used". <br><br> Which one of them needs to have this ability is determined by `target_used`. |
+
+In Apoli terms for the `target_used` parameter: `actor` would be for "Action On Entity Use", and `target` would be for "Action On Being Used"
 
 ## Settings
 
