@@ -1,15 +1,16 @@
 ID: `kryptonite:action_on_entity_use`
 
-Runs actions when the player that has this ability "uses" (right-clicks) an entity.
+Runs actions when a player "uses" (right-clicks) an entity.
 
 | Note |
 | ---- |
-| In the context of this ability, the `actor` is the entity that has the ability & the `target` is the entity that was "used" (right-clicked). |
+| In the context of this ability, the `actor` is the entity that did the "usage" action & the `target` is the entity that was "used". <br> Which one of them needs to have this ability is determined by `target_used`. |
 
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
+| `target_used` | `"actor" "target"` | Determines which entity needs to have this ability. If `actor`, the actions run when the entity with this ability `uses` an entity. If `target`, the actions run when the entity with this ability is `used` by an entity. | `"actor"` | / |
 | `bientity_actions` | Bi Action, Bi Action[] | If specified, these actions will be run on either or both the `actor` & `target` entities. | false | / |
 | `bientity_conditions` | Bi Condition, Bi Condition[] | If specified, the specified actions will only be run if these conditions are fulfilled by either or both `actor` & `target` entities. | false | / |
 | `held_item_actions` | Item Action, Item Action[] | If specified, these actions will be run on the item used by the `actor` entity for right-clicking the `target` entity. | false | / |
