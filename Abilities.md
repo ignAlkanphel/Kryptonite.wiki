@@ -33,7 +33,6 @@
 - [Freeze](https://github.com/ignAlkanphel/Kryptonite/wiki/Freeze-(Ability))
 - [Game Event Listener](https://github.com/ignAlkanphel/Kryptonite/wiki/Game-Event-Listener-(Ability))
 - [Glowing](https://github.com/ignAlkanphel/Kryptonite/wiki/Glowing-(Ability))
-- [Immediate Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Immediate-Respawn-(Ability))
 - [Intangibility](https://github.com/ignAlkanphel/Kryptonite/wiki/Intangibility-(Ability))
 - [Keep Inventory](https://github.com/ignAlkanphel/Kryptonite/wiki/Keep-Inventory-(Ability))
 - [Modify Block Destroy Speed](https://github.com/ignAlkanphel/Kryptonite/wiki/Modify-Block-Destroy-Speed-(Ability))
