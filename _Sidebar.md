@@ -13,7 +13,7 @@
 ### Conditions
 
 - [Conditions](https://github.com/ignAlkanphel/Kryptonite/wiki/Conditions)
-- [Bi Conditions](https://github.com/ignAlkanphel/Kryptonite/wiki/Bi-Conditions)
+- ~~[Bi Conditions](https://github.com/ignAlkanphel/Kryptonite/wiki/Bi-Conditions)~~
 - [Item Conditions](https://github.com/ignAlkanphel/Kryptonite/wiki/Item-Conditions)
 - [Block Conditions](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Conditions)
 - [Damage Conditions](https://github.com/ignAlkanphel/Kryptonite/wiki/Damage-Conditions)
@@ -24,7 +24,7 @@
 ### Actions
 
 - [Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Actions)
-- [Bi Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Bi-Actions)
+- ~~[Bi Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Bi-Actions)~~
 - [Item Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Item-Actions)
 - [Block Actions](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Actions)
 
