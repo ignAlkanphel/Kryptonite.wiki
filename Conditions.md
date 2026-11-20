@@ -20,7 +20,6 @@
 - [Fluid Height](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Height-(Condition))
 - [Has Effect](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Effect-(Condition))
 - [Has Respawn](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-Respawn-(Condition))
-- [Has UUID](https://github.com/ignAlkanphel/Kryptonite/wiki/Has-UUID-(Condition))
 - [Inventory](https://github.com/ignAlkanphel/Kryptonite/wiki/Inventory-(Condition))
 - [Is Effect Possible](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Effect-Possible-(Condition))
 - [Is Entity](https://github.com/ignAlkanphel/Kryptonite/wiki/Is-Entity-(Condition))
@@ -35,3 +34,4 @@
 - [Vehicle Riding](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-(Condition))
 - [Vehicle Riding Recursive](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-Recursive-(Condition))
 - [Vehicle Riding Root](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-Root-(Condition))
+- [UUID](https://github.com/ignAlkanphel/Kryptonite/wiki/UUID-(Condition))
