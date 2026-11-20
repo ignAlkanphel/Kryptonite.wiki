@@ -1,3 +1,3 @@
-ID: `kryptonite:is_in_snow`
+ID: `kryptonite:in_snow`
 
 Checks if it's snowing above the block.
