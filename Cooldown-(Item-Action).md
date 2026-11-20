@@ -6,7 +6,7 @@ Puts the item stack on cooldown for the holding player.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `ticks` | (Dynamic) Value | Duration of the cooldown. | false | 20 |
+| `ticks` | Integer (Dynamic) Value (0 ~ 2147483647) | Duration of the cooldown. | false | 20 |
 
 ### Examples
 
