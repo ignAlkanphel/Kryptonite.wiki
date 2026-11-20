@@ -28,12 +28,6 @@
 
 ***
 
-### Values
-
-- [Values](https://github.com/ignAlkanphel/Kryptonite/wiki/Values)
-
-***
-
 ### Miscellaneous
 
 - [Attributes](https://github.com/ignAlkanphel/Kryptonite/wiki/Attributes)
