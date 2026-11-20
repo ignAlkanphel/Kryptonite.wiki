@@ -1,12 +1,12 @@
 ID: `kryptonite:holder_action`
 
-Runs actions on the entity holding this item stack. Does nothing if the item has no holder.
+Performs actions on the entity holding this item stack. Does nothing if the item has no holder.
 
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `actions` | Action, Action[] | The actions to run on the holding entity. | true | / |
+| `actions` | Action, Action[] | Action(s) performed on the holding entity. | true | / |
 
 ### Examples
 
