@@ -31,8 +31,6 @@ That context allows them to check blocks in the world.
 - [Light Level](https://github.com/ignAlkanphel/Kryptonite/wiki/Light-Level-(Block-Condition))
 - [Movement Blocking](https://github.com/ignAlkanphel/Kryptonite/wiki/Movement-Blocking-(Block-Condition))
 - [NBT](https://github.com/ignAlkanphel/Kryptonite/wiki/NBT-(Block-Condition))
+- [Offset](https://github.com/ignAlkanphel/Kryptonite/wiki/Offset-(Block-Condition))
 - [Replaceable](https://github.com/ignAlkanphel/Kryptonite/wiki/Replaceable-(Block-Condition))
 - [Water Loggable](https://github.com/ignAlkanphel/Kryptonite/wiki/Water-Loggable-(Block-Condition))
-
-# Meta
-- [Offset](https://github.com/ignAlkanphel/Kryptonite/wiki/Offset-(Block-Condition))
