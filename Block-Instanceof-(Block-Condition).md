@@ -1,4 +1,4 @@
-ID: `kryptonite:is_block`
+ID: `kryptonite:block_instanceof`
 
 Checks what `instanceof` type the block is.
 
@@ -12,7 +12,7 @@ Checks what `instanceof` type the block is.
 
 ```json
 {
-    "type": "kryptonite:timelines",
+    "type": "kryptonite:block_instanceof",
     "instanceof": "sapling"
 }
 ```
