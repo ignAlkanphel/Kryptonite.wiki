@@ -1,4 +1,4 @@
-Block Actions operate on the context: `BlockConditionContext(SavedBlockPosition savedBlockPosition)`
+Block Actions operate on the context: `BlockActionContext(ServerLevel level, BlockPos pos, Optional<Direction> direction)`
 
 That context allows them to operate on blocks in the world.
 
