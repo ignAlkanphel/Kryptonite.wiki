@@ -6,7 +6,7 @@ Removes items from the item stack.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `amount` | (Dynamic) Value | Amount of items to remove. | false | 1 |
+| `amount` | Integer (Dynamic) Value (0 ~ 2147483647) | Amount of items to remove. | false | 1 |
 
 ### Examples
 
