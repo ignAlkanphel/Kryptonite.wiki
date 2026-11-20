@@ -11,7 +11,7 @@ Checks and compares the value of items considered as fuel.
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | The fuel time value (in ticks) of the item stack should be compared to the value. | false | GREATER_THAN |
-| `compare_to` | (Dynamic) Value | The value at which the fuel time value (in ticks) of the item stack will be compared to. | true | / |
+| `compare_to` | Integer (Dynamic) Value (0 ~ 2147483647) | The value at which the fuel time value (in ticks) of the item stack will be compared to. | true | / |
 
 ### Examples
 
