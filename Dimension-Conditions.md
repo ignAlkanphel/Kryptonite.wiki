@@ -1,4 +1,4 @@
-Dimension Conditions operate on the context: `DimensionConditionContext(DimensionType dimensionType, Level level, Entity entity)`
+Dimension Conditions operate on the context: `DimensionConditionContext(DimensionType dimensionType, @Nullable Level level, @Nullable Entity entity)`
 
 That context allows them to check the properties of a dimension.
 
