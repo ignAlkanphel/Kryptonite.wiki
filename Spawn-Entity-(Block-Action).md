@@ -7,8 +7,8 @@ Spawns an entity at the block's position.
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `entity_type` | Entity Type ID(s) \/ Tag | The entity to spawn of the specified Entity IDs or tags. | true | / |
-| `entity_actions` | Action, Action[] | If specified, these actions will run on the spawned entity. | false | / |
-| `entity_nbt` | NBT | If specified, this NBT data will apply to the spawned entity. | false | / |
+| `entity_actions` | Action, Action[] | Action(s) performed on the spawned entity. | false | / |
+| `entity_nbt` | NBT | The NBT data applied to the spawned entity. | false | / |
 
 ### Examples
 
