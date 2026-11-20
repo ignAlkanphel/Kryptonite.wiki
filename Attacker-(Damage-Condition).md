@@ -6,7 +6,7 @@ Checks whether the damage source is from an entity.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `conditions` | Condition, Condition[] | If specified, the attacker entity must fulfill these conditions. | false | / |
+| `conditions` | Condition, Condition[] | Condition(s) the attacker entity must meet. | false | / |
 
 ### Examples
 
