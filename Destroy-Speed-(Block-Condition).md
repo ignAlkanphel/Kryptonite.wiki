@@ -10,5 +10,5 @@ Checks and compares the destroy speed value of the block.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
+| `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | Comparison operator being used | true | / |
 | `compare_to` | Float / Value | Value that is being compared against | true | / |
