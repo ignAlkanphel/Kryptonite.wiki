@@ -4,7 +4,7 @@ Compares the result of the specified command to the specified value at the posit
 
 | Note |
 | ---- |
-| This operates server-side. |
+| Operates server-side. |
 
 ## Settings
 
