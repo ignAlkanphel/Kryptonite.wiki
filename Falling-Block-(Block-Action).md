@@ -6,6 +6,6 @@ Converts a block into the "minecraft:falling_block" entity.
 
 ```json
 {
-    "type": "kryptonite:bone_meal"
+    "type": "kryptonite:falling_block"
 }
 ```
