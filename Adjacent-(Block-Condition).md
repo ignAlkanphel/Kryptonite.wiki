@@ -1,12 +1,12 @@
 ID: `kryptonite:adjacent`
 
-Checks and compares whether a specified amount of blocks adjacent to the block in question fulfills the block conditions.
+Checks and compares whether a specified amount of blocks adjacent to the block in question meets conditions.
 
 ## Settings
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `adjacent_conditions` | Block Condition, Block Condition[] | The block conditions that must be fulfilled by adjacent blocks to count towards the check. | true | / |
+| `adjacent_conditions` | Block Condition, Block Condition[] | Block condition(s) that must be met by adjacent blocks to count towards the check. | true | / |
 | `comparator` | `"=" "!=" "<" ">" "<=" ">="` | Comparison operator being used | true | / |
 | `compare_to` | (Dynamic) Value | Value that is being compared against | true | / |
 
