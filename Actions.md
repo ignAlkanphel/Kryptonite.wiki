@@ -8,6 +8,7 @@
 - [Add Velocity](https://github.com/ignAlkanphel/Kryptonite/wiki/Add-Velocity-(Action))
 - [Area of Effect](https://github.com/ignAlkanphel/Kryptonite/wiki/Area-of-Effect-(Action))
 - [Block Action At](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Action-At-(Action))
+- [Dismount](https://github.com/ignAlkanphel/Kryptonite/wiki/Dismount-(Action))
 - [Display Item Activation
 ](https://github.com/ignAlkanphel/Kryptonite/wiki/Display-Item-Activation-(Action))
 - [Equipment](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipment-(Action))
@@ -21,8 +22,3 @@
 - [Respawn Teleport](https://github.com/ignAlkanphel/Kryptonite/wiki/Respawn-Teleport-(Action))
 - [Respawn Reset](https://github.com/ignAlkanphel/Kryptonite/wiki/Respawn-Reset-(Action))
 - [Switch Hotbar Slot](https://github.com/ignAlkanphel/Kryptonite/wiki/Switch-Hotbar-Slot-(Action))
-- [Vehicle Dismount](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Dismount-(Action))
-- [Vehicle Passenger Action
-](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Passenger-Action-(Action))
-- [Vehicle Riding Action
-](https://github.com/ignAlkanphel/Kryptonite/wiki/Vehicle-Riding-Action-(Action))
