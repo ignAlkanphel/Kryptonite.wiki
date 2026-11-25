@@ -10,14 +10,14 @@ Creates an explosion.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `destructible` | Block Condition, Block Condition[] | If specified, the blocks that fulfill these conditions CAN be destroyed by the explosion. | false | / |
-| `indestructible` | Block Condition, Block Condition[] | If specified, the blocks that fulfill these conditions can NOT be destroyed by the explosion. | false | / |
+| `destructible` | Block Condition, Block Condition[] | Block condition(s) the blocks in the explosion must meet to be destroyed. | false | / |
+| `indestructible` | Block Condition, Block Condition[] | Block condition(s) the blocks in the explosion must meet to not be affected. | false | / |
 | `destruction_type` | [Destruction Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Destruction-Type-(Action-Result)) | How the explosion interacts with blocks. | false | BLOCK |
-| `damage_bientity_conditions` | Bi Condition, Bi Condition[] | If specified, determines if an entity will be damaged by the explosion if these conditions are fulfilled. In the context of this field, the `actor` is the entity who ran this action & the `target` is the entity in the explosion radius. | false | / |
-| `damage_self` | (Dynamic) Value | If the entity that triggered the explosion also takes damage from it. | false | true |
-| `create_fire` | (Dynamic) Value | If the explosion creates fire (e.g. a ghast fireball). | false | false |
-| `power` | (Dynamic) Value | The strength/radius of the explosion. | true | / |
-| `indestructible_resistance` | (Dynamic) Value | The explosion resistance value used for indestructible blocks. | false | 10.0 |
+| `damage_entity_conditions` | Condition, Condition[] | Condition(s) an entity must meet to take damage from the explosion. | false | / |
+| `damage_self` | Boolean / Value | If true, the entity that triggered the explosion will also take damage from it. | false | true |
+| `create_fire` | Boolean / Value | If true, the explosion will create fire (e.g. ghast fireball). | false | false |
+| `power` | Integer / Value | The strength/radius of the explosion. | true | / |
+| `indestructible_resistance` | Float / Value | The explosion resistance value used for indestructible blocks. | false | 10.0 |
 
 ### Examples
 
@@ -27,12 +27,9 @@ Creates an explosion.
     "power": 2,
     "destruction_type": "mob",
     "damage_self": false,
-    "damage_bientity_conditions": {
-      "type": "kryptonite:target_condition",
-      "conditions": {
+    "damage_entity_conditions": {
         "type": "palladium:entity_type",
         "entity_type": "minecraft:villager"
-      }
    }
 }
 ```
