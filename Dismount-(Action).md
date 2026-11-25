@@ -1,3 +1,3 @@
-ID: `kryptonite:vehicle_dismount`
+ID: `kryptonite:dismount`
 
 Dismounts the entity from their vehicle.
