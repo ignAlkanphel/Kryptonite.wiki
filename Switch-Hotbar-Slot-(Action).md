@@ -6,7 +6,7 @@ Switches the player's selected hotbar slot.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `slot` | Integer (Dynamic) Value (0 ~ 8) | The hotbar slot to force a switch to. | true | / |
+| `slot` | Integer / Value (0 ~ 8) | The hotbar slot to force a switch to. | true | / |
 
 ### Examples
 
