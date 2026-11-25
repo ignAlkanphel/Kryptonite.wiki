@@ -6,7 +6,6 @@
 
 - [Ability Cooldown](https://github.com/ignAlkanphel/Kryptonite/wiki/Ability-Cooldown-(Action))
 - [Add Velocity](https://github.com/ignAlkanphel/Kryptonite/wiki/Add-Velocity-(Action))
-- [Area of Effect](https://github.com/ignAlkanphel/Kryptonite/wiki/Area-of-Effect-(Action))
 - [Block Action At](https://github.com/ignAlkanphel/Kryptonite/wiki/Block-Action-At-(Action))
 - [Dismount](https://github.com/ignAlkanphel/Kryptonite/wiki/Dismount-(Action))
 - [Display Item Activation
