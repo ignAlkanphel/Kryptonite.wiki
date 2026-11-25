@@ -1,6 +1,6 @@
 ID: `kryptonite:ability_cooldown`
 
-Triggers the cooldown of the specified ability if it has one.
+Triggers the cooldown of anability if it has one.
 
 ## Settings
 
