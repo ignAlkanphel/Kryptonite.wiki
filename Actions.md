@@ -14,6 +14,7 @@
 - [Equipment](https://github.com/ignAlkanphel/Kryptonite/wiki/Equipment-(Action))
 - [Explode](https://github.com/ignAlkanphel/Kryptonite/wiki/Explode-(Action))
 - [Game Event](https://github.com/ignAlkanphel/Kryptonite/wiki/Game-Event-(Action))
+- [Last Location Modify](https://github.com/ignAlkanphel/Kryptonite/wiki/Last-Location-Modify-(Action))
 - [Pocket Anvil](https://github.com/ignAlkanphel/Kryptonite/wiki/Pocket-Anvil-(Action))
 - [Pocket Crafting Table](https://github.com/ignAlkanphel/Kryptonite/wiki/Pocket-Crafting-Table-(Action))
 - [Pocket Enchanting Table](https://github.com/ignAlkanphel/Kryptonite/wiki/Pocket-Enchanting-Table-(Action))
