@@ -21,4 +21,5 @@
 - [Raycast](https://github.com/ignAlkanphel/Kryptonite/wiki/Raycast-(Action))
 - [Respawn Teleport](https://github.com/ignAlkanphel/Kryptonite/wiki/Respawn-Teleport-(Action))
 - [Respawn Reset](https://github.com/ignAlkanphel/Kryptonite/wiki/Respawn-Reset-(Action))
+- [Set In Love](https://github.com/ignAlkanphel/Kryptonite/wiki/Set-In-Love-(Action))
 - [Switch Hotbar Slot](https://github.com/ignAlkanphel/Kryptonite/wiki/Switch-Hotbar-Slot-(Action))
