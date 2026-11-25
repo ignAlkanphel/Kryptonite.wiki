@@ -6,4 +6,4 @@ Allows the player to open an instance of the Anvil GUI at their location.
 
 | Key | Type | Description | Required | Fallback |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `increment_stat` | (Dynamic) Value | If true, the `Interactions with Anvil` stat will be incremented. | false | true |
+| `increment_stat` | Boolean / Value | If true, the `Interactions with Anvil` stat will be incremented. | false | true |
