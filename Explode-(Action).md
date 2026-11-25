@@ -16,8 +16,8 @@ Creates an explosion.
 | `damage_entity_conditions` | Condition, Condition[] | Condition(s) an entity must meet to take damage from the explosion. | false | / |
 | `damage_self` | Boolean / Value | If true, the entity that triggered the explosion will also take damage from it. | false | true |
 | `create_fire` | Boolean / Value | If true, the explosion will create fire (e.g. ghast fireball). | false | false |
-| `power` | Integer / Value | The strength/radius of the explosion. | true | / |
-| `indestructible_resistance` | Float / Value | The explosion resistance value used for indestructible blocks. | false | 10.0 |
+| `power` | (0 ~ Float.MAX_VALUE) | The strength/radius of the explosion. | true | / |
+| `indestructible_resistance` | Float / Value (0 ~ Float.MAX_VALUE) | The explosion resistance value used for indestructible blocks. | false | 10.0 |
 
 ### Examples
 
