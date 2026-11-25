@@ -8,7 +8,7 @@ Checks and compares the enchantment level of an item.
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `enchantment` | Enchantment | The enchantment to check. If omitted, checks any enchantment. | false | / |
 | `comparator` | [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type)) | The comparison operator used to compare the enchantment level. | true | / |
-| `compare_to` | Integer (Dynamic) Value (0 ~ 2147483647) | The enchantment level to compare against. | true | / |
+| `compare_to` | Integer / Value (0 ~ 2147483647) | The enchantment level to compare against. | true | / |
 
 ### Examples
 
