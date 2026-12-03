@@ -12,7 +12,6 @@ Explanation of some JSON fields that are used in abilities, conditions, and acti
 # List
 - [Action Result](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-Result-(Setting-Type))
 - [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type))
-- [Destruction Type](https://github.com/ignAlkanphel/Kryptonite/wiki/Destruction-Type-(Action-Result))
 - [Fluid Handling](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Handling-(Setting-Type))
 - [Key Bind](https://github.com/ignAlkanphel/Kryptonite/wiki/Key-Bind-(Setting-Type))
 - [Shape](https://github.com/ignAlkanphel/Kryptonite/wiki/Shape-(Setting-Type))
