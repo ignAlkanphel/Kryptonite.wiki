@@ -10,7 +10,6 @@ Explanation of some JSON fields that are used in abilities, conditions, and acti
 - [(Dynamic) Vector3i Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-Vector-3i-Value-(Setting-Type))
 
 # List
-- [Action Result](https://github.com/ignAlkanphel/Kryptonite/wiki/Action-Result-(Setting-Type))
 - [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type))
 - [Fluid Handling](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Handling-(Setting-Type))
 - [Key Bind](https://github.com/ignAlkanphel/Kryptonite/wiki/Key-Bind-(Setting-Type))
