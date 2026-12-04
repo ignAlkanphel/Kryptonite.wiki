@@ -1,10 +1,5 @@
 Explanation of some JSON fields that are used in abilities, conditions, and actions.
 
-# List (Values)
-- [Value Modifier](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-(Setting-Type))
-- [Value Modifier Operation](https://github.com/ignAlkanphel/Kryptonite/wiki/Value-Modifier-Operation-(Setting-Type))
-- [(Dynamic) RGBA Value](https://github.com/ignAlkanphel/Kryptonite/wiki/(Dynamic)-RGBA-Value-Modifiers-(Setting-Type))
-
 # List
 - [Comparator](https://github.com/ignAlkanphel/Kryptonite/wiki/Comparator-(Setting-Type))
 - [Fluid Handling](https://github.com/ignAlkanphel/Kryptonite/wiki/Fluid-Handling-(Setting-Type))
